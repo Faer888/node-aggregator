@@ -351,7 +351,7 @@ def is_private_ip(ip):
 
 
 def get_countries_batch(ip_list):
-    """批量查询IP归属地（使用免费 ip-api.com）"""
+    """批量查询IP归属地（使用免费 ip-api.com，HTTP only）"""
     results = {}
     batch_size = 100
     unique_ips = list(set(ip_list))
@@ -361,7 +361,7 @@ def get_countries_batch(ip_list):
         batch = unique_ips[i:i + batch_size]
         try:
             r = requests.post(
-                "https://ip-api.com/batch?fields=status,countryCode",
+                "http://ip-api.com/batch?fields=status,countryCode",
                 json=batch,
                 timeout=15,
                 headers={"Accept": "application/json"}
