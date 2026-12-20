@@ -1,0 +1,12 @@
+{
+  "updated_at": "2026-12-20T03:57:14.280067+00:00",
+  "total_sources": 9,
+  "total_parsed": 9868,
+  "after_dedup": 3185,
+  "after_test": 2136,
+  "output_count": 1980,
+  "by_region": {
+    "XX": 2069,
+    "LOCAL": 67
+  }
+}
