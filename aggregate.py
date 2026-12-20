@@ -351,7 +351,7 @@ def is_private_ip(ip):
 
 
 def get_countries_batch(ip_list):
-    """批量查询IP归属地"""
+    """批量查询IP归属地（使用免费 ip-api.com）"""
     results = {}
     batch_size = 100
     unique_ips = list(set(ip_list))
@@ -361,16 +361,16 @@ def get_countries_batch(ip_list):
         batch = unique_ips[i:i + batch_size]
         try:
             r = requests.post(
-                "https://ipinfo.io/batch",
+                "https://ip-api.com/batch?fields=status,countryCode",
                 json=batch,
-                timeout=10,
+                timeout=15,
                 headers={"Accept": "application/json"}
             )
             if r.status_code == 200:
                 data = r.json()
                 for ip, info in zip(batch, data):
-                    if isinstance(info, dict):
-                        results[ip] = info.get("country", "XX")
+                    if isinstance(info, dict) and info.get("status") == "success":
+                        results[ip] = info.get("countryCode", "XX")
                     else:
                         results[ip] = "XX"
             else:
