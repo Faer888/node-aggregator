@@ -1,0 +1,3828 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+proxies:
+- name: 🌍 XX-1
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 XX-2
+  type: vless
+  server: saas.sin.fan
+  port: 2096
+  uuid: ''
+  tls: false
+- name: 🌍 XX-3
+  type: anytls
+  server: er8u54dh.df6h451rh.xin
+  port: 443
+- name: 🌍 XX-4
+  type: anytls
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+- name: 🌍 XX-5
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  tls: true
+  servername: ''
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 XX-6
+  type: trojan
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  tls: true
+  servername: ''
+- name: 🌍 XX-7
+  type: anytls
+  server: a54ge.df6h451rh.xin
+  port: 443
+- name: 🌍 XX-8
+  type: anytls
+  server: 56481.df6h451rh.xin
+  port: 443
+- name: 🌍 XX-9
+  type: vless
+  server: rsvnor.oi6nyeiv51.h1cloud.lol
+  port: 443
+  uuid: ac070cea-12f5-418b-8f13-c373835f83f0
+  tls: true
+  servername: rsvnor.oi6nyeiv51.h1cloud.lol
+- name: 🌍 XX-10
+  type: anytls
+  server: see.dongliyun.click
+  port: 12344
+- name: 🌍 XX-11
+  type: anytls
+  server: taiji.lol
+  port: 27456
+- name: 🌍 XX-12
+  type: vless
+  server: 08027.sdwan.digitaldashcloud.com
+  port: 5457
+  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
+  tls: true
+  servername: api.adidas.com
+- name: 🌍 XX-13
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27120
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  tls: true
+  servername: ''
+- name: 🌍 XX-14
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27190
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  tls: true
+  servername: ''
+- name: 🌍 XX-15
+  type: anytls
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+- name: 🌍 XX-16
+  type: anytls
+  server: taiji.lol
+  port: 11987
+- name: 🌍 XX-17
+  type: anytls
+  server: taiji.lol
+  port: 51299
+- name: 🌍 XX-18
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27175
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  tls: true
+  servername: ''
+- name: 🌍 XX-19
+  type: vless
+  server: snowflake.com
+  port: 443
+  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  tls: true
+  servername: wallweb-4ez.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 XX-20
+  type: http
+  server: dl1-us.freeconnect.link
+  port: 9251
+- name: 🌍 XX-21
+  type: http
+  server: fan.365747.xyz
+  port: 443
+- name: 🌍 XX-22
+  type: http
+  server: fr003.freeconnect.link
+  port: 9251
+- name: 🌍 XX-23
+  type: http
+  server: fr017.freeconnect.link
+  port: 9251
+- name: 🌍 XX-24
+  type: http
+  server: fr012.freeconnect.link
+  port: 9251
+- name: 🌍 XX-25
+  type: vless
+  server: rangers-lawyer-intend-journalist.trycloudflare.com
+  port: 443
+  uuid: e4e408d6-0040-4a8f-81a7-ac4297c73a78
+  tls: true
+  servername: rangers-lawyer-intend-journalist.trycloudflare.com
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 XX-26
+  type: http
+  server: fan.226278.xyz
+  port: 443
+- name: 🌍 XX-27
+  type: vless
+  server: public.external.exit51.eclipsecore.is
+  port: 443
+  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+  tls: true
+  servername: public.external.exit51.eclipsecore.is
+- name: 🌍 XX-28
+  type: http
+  server: br4-tr.freeconnect.link
+  port: 9251
+- name: 🌍 XX-29
+  type: vmess
+  server: guanwang.awsno.com
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 XX-30
+  type: http
+  server: fan.596189.xyz
+  port: 443
+- name: 🌍 XX-31
+  type: http
+  server: fan.571589.xyz
+  port: 443
+- name: 🌍 XX-32
+  type: vless
+  server: u3.0k0.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  tls: true
+  servername: u3.0k0.ccwu.cc
+- name: 🌍 XX-33
+  type: http
+  server: tw4-cdn-route.couldflare-cdn.com
+  port: 443
+- name: 🌍 XX-34
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 XX-35
+  type: vmess
+  server: yg1.ygkkk.dpdns.org
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-36
+  type: vmess
+  server: de4.niekotin.de
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-37
+  type: vmess
+  server: planb.mojcn.com.linuxlh.xin
+  port: 16617
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-38
+  type: vless
+  server: edge-lab-b.10media.top
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-39
+  type: trojan
+  server: ja262.magiclampcloud.cn
+  port: 59443
+  password: ''
+  tls: true
+  servername: ''
+- name: 🌍 XX-40
+  type: vless
+  server: k2.cloud--vpn.site
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-41
+  type: hysteria2
+  server: sky2.tw.fastline0927.com
+  port: 443
+  password: ''
+  sni: ''
+- name: 🌍 XX-42
+  type: vmess
+  server: '[2a06:98c1:4c::6a0:c832]'
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-43
+  type: vmess
+  server: uk01a.anyco.vip
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-44
+  type: hysteria2
+  server: assets.gateway-stream.com
+  port: 52008
+  password: ''
+  sni: ''
+- name: 🌍 XX-45
+  type: vmess
+  server: '[2803:f800:53::fe8d:e4fc]'
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-46
+  type: vmess
+  server: eu3.998998.best
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-47
+  type: hysteria2
+  server: ide.vipvirtualnet.eu
+  port: 30746
+  password: ''
+  sni: ''
+- name: 🌍 XX-48
+  type: vmess
+  server: speedtest.org
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-49
+  type: vless
+  server: bsay.de
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-50
+  type: vmess
+  server: heu83ujieiwoeu83j2ewjehuwehu8.dentiscan.ca
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-51
+  type: vless
+  server: es3.h1cloud.net
+  port: 25136
+  uuid: ''
+  tls: false
+- name: 🌍 XX-52
+  type: vless
+  server: 714b03401f10.salzivo.ir
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-53
+  type: trojan
+  server: ja304.magiclampcloud.cn
+  port: 59443
+  password: ''
+  tls: true
+  servername: ''
+- name: 🌍 XX-54
+  type: vmess
+  server: cf.0sm.com
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-55
+  type: vmess
+  server: mix2.998998.best
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-56
+  type: vmess
+  server: de-d21e56c13c.shamanapp.online
+  port: 33744
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-57
+  type: trojan
+  server: tyy129.magiclampcloud.com
+  port: 59443
+  password: ''
+  tls: true
+  servername: ''
+- name: 🌍 XX-58
+  type: vmess
+  server: jp4.998998.best
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-59
+  type: vless
+  server: fAranGiligi.89028.0914.567.901ttit.SaVFasF.Ir
+  port: 41432
+  uuid: ''
+  tls: false
+- name: 🌍 XX-60
+  type: hysteria2
+  server: assets.gateway-stream.com
+  port: 52076
+  password: ''
+  sni: ''
+- name: 🌍 XX-61
+  type: vless
+  server: pl-waw.dontblockmepls.com
+  port: 2063
+  uuid: ''
+  tls: false
+- name: 🌍 XX-62
+  type: vmess
+  server: cf.scpnb.top
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-63
+  type: vless
+  server: grq2.sublinkplas.ir
+  port: 64361
+  uuid: ''
+  tls: false
+- name: 🌍 XX-64
+  type: vmess
+  server: cf.0sm.com
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-65
+  type: hysteria2
+  server: se1.kr.fastline0927.com
+  port: 443
+  password: ''
+  sni: ''
+- name: 🌍 XX-66
+  type: vless
+  server: accountdb.ir
+  port: 80
+  uuid: ''
+  tls: false
+- name: 🌍 XX-67
+  type: vless
+  server: cf.090227.xyz
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-68
+  type: vmess
+  server: '[2a06:98c1:3108::dac:6f9c]'
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-69
+  type: vless
+  server: snapp.ir
+  port: 2095
+  uuid: ''
+  tls: false
+- name: 🌍 XX-70
+  type: hysteria2
+  server: assets.gateway-stream.com
+  port: 52051
+  password: ''
+  sni: ''
+- name: 🌍 XX-71
+  type: vless
+  server: betty.ns.cloudflare.com
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-72
+  type: hysteria2
+  server: assets.gateway-stream.com
+  port: 52000
+  password: ''
+  sni: ''
+- name: 🌍 XX-73
+  type: vless
+  server: eu02.123450908.xyz
+  port: 2052
+  uuid: ''
+  tls: false
+- name: 🌍 XX-74
+  type: vless
+  server: ip.feywebsite.ir
+  port: 2096
+  uuid: ''
+  tls: false
+- name: 🌍 XX-75
+  type: trojan
+  server: sclass-01.catcat321.com
+  port: 20103
+  password: ''
+  tls: true
+  servername: ''
+- name: 🌍 XX-76
+  type: hysteria2
+  server: assets.gateway-stream.com
+  port: 52022
+  password: ''
+  sni: ''
+- name: 🌍 XX-77
+  type: vless
+  server: cctvhikvision.center
+  port: 2053
+  uuid: ''
+  tls: false
+- name: 🌍 XX-78
+  type: hysteria2
+  server: pl-reserv.alderfield.apruxdomain.xyz
+  port: 443
+  password: ''
+  sni: ''
+- name: 🌍 XX-79
+  type: hysteria2
+  server: assets.gateway-stream.com
+  port: 52060
+  password: ''
+  sni: ''
+- name: 🌍 XX-80
+  type: vless
+  server: xray-fqer2v7f-workspace-v5kuc1.cloady.io
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-81
+  type: vmess
+  server: nl-2a972c8052.shamanapp.online
+  port: 33736
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-82
+  type: hysteria2
+  server: assets.gateway-stream.com
+  port: 52087
+  password: ''
+  sni: ''
+- name: 🌍 XX-83
+  type: vmess
+  server: cdn.sfacg.uk
+  port: 2083
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-84
+  type: vless
+  server: fr.noooo.win
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-85
+  type: vless
+  server: mail12.hotservice.icu
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-86
+  type: vmess
+  server: tg.hrmp.kdns.fr
+  port: 8443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-87
+  type: hysteria2
+  server: samurai.h4ck.me
+  port: 443
+  password: ''
+  sni: ''
+- name: 🌍 XX-88
+  type: vmess
+  server: cf.090227.xyz
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-89
+  type: vmess
+  server: us5-1.998998.best
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-90
+  type: vless
+  server: app-ms-33.ecom-ai-solutions.com
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-91
+  type: hysteria2
+  server: cn2.jp.fastline0927.com
+  port: 443
+  password: ''
+  sni: ''
+- name: 🌍 XX-92
+  type: vless
+  server: news.zoom.us
+  port: 8443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-93
+  type: vless
+  server: foliose.merlano.monster
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-94
+  type: vmess
+  server: www.shopify.com
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-95
+  type: tuic
+  server: 3cbbc5b1-tegxs0-ttyjoe-ieln.sjc.oshuawei.com
+  port: 443
+- name: 🌍 XX-96
+  type: vmess
+  server: '[2a06:98c1:310f::d7a3:52e1]'
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-97
+  type: vless
+  server: luminexorizon.ink
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-98
+  type: vmess
+  server: skk.moe
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-99
+  type: hysteria2
+  server: es2b.h1cloud.club
+  port: 25232
+  password: ''
+  sni: ''
+- name: 🌍 XX-100
+  type: hysteria2
+  server: vps.wannian.fun
+  port: 443
+  password: ''
+  sni: ''
+- name: 🌍 XX-101
+  type: vmess
+  server: planb.mojcn.com.linuxlh.xin
+  port: 16626
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-102
+  type: vmess
+  server: node.socks5.kdns.fr
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-103
+  type: vmess
+  server: world.t.51guangtaobao.com
+  port: 2510
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-104
+  type: vmess
+  server: saas.sin.fan
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-105
+  type: vless
+  server: cf.9999669.xyz
+  port: 2087
+  uuid: ''
+  tls: false
+- name: 🌍 XX-106
+  type: vmess
+  server: loveourlive.com
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-107
+  type: vmess
+  server: cf.877771.xyz
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-108
+  type: hysteria2
+  server: assets.gateway-stream.com
+  port: 52002
+  password: ''
+  sni: ''
+- name: 🌍 XX-109
+  type: vless
+  server: bridge.kolhoz.fuck-rkn.xyz
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-110
+  type: hysteria2
+  server: assets.gateway-stream.com
+  port: 52021
+  password: ''
+  sni: ''
+- name: 🌍 XX-111
+  type: vless
+  server: ws3.falmero.store
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-112
+  type: vless
+  server: se.shahankhan.ir
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-113
+  type: vless
+  server: uk1.fromblancwithlove.com
+  port: 8443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-114
+  type: hysteria2
+  server: assets.gateway-stream.com
+  port: 52023
+  password: ''
+  sni: ''
+- name: 🌍 XX-115
+  type: hysteria2
+  server: assets.gateway-stream.com
+  port: 52013
+  password: ''
+  sni: ''
+- name: 🌍 XX-116
+  type: vless
+  server: lnd.onlysima.com
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-117
+  type: hysteria2
+  server: assets.gateway-stream.com
+  port: 52025
+  password: ''
+  sni: ''
+- name: 🌍 XX-118
+  type: vless
+  server: love.ns.cloudflare.com
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-119
+  type: vmess
+  server: or3.sfacg.uk
+  port: 2083
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-120
+  type: vless
+  server: sync.2ml.bid
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-121
+  type: vmess
+  server: uk3-2.998998.best
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-122
+  type: hysteria2
+  server: assets.gateway-stream.com
+  port: 52088
+  password: ''
+  sni: ''
+- name: 🌍 XX-123
+  type: vmess
+  server: cg1c12.waimaojd.com
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-124
+  type: vless
+  server: nl08.abvpn.ru
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-125
+  type: vless
+  server: www.speedtest.org
+  port: 8080
+  uuid: ''
+  tls: false
+- name: 🌍 XX-126
+  type: vmess
+  server: ct.877774.xyz
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 XX-127
+  type: vless
+  server: woodgrain.filnex.baby
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-128
+  type: vless
+  server: de-fra-2.opentun.net
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-129
+  type: hysteria2
+  server: assets.gateway-stream.com
+  port: 52030
+  password: ''
+  sni: ''
+- name: 🌍 XX-130
+  type: vless
+  server: cf.130519.xyz
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-131
+  type: vless
+  server: zeus-2.yaghoote-sorkh.ir
+  port: 5501
+  uuid: ''
+  tls: false
+- name: 🌍 XX-132
+  type: vless
+  server: 76574ct.nl8.h1clayd.click
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 XX-133
+  type: hysteria2
+  server: edge.hankli1214.xyz
+  port: 443
+  password: ''
+  sni: ''
+- name: 🇺🇸 美国-1
+  type: vless
+  server: 104.16.148.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇺🇸 美国-2
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇺🇸 美国-3
+  type: vless
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇺🇸 美国-4
+  type: http
+  server: 138.199.35.207
+  port: 9002
+- name: 🇺🇸 美国-5
+  type: vmess
+  server: 173.232.182.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: 🇺🇸 美国-6
+  type: vless
+  server: 84.32.54.174
+  port: 443
+  uuid: 432a6c28-d3f3-4738-9324-a94141ae01f4
+  tls: true
+  servername: erast-gold.ru
+- name: 🇺🇸 美国-7
+  type: vmess
+  server: 158.173.6.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: 🇺🇸 美国-8
+  type: vless
+  server: 104.21.89.181
+  port: 2052
+  uuid: 96ad8fa3-d944-46f9-a401-b29704b11cdd
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇺🇸 美国-9
+  type: vmess
+  server: 173.232.182.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: 🇺🇸 美国-10
+  type: vmess
+  server: 40.27.216.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: 🇺🇸 美国-11
+  type: vmess
+  server: 173.232.182.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: 🇺🇸 美国-12
+  type: http
+  server: 149.88.21.129
+  port: 443
+- name: 🇺🇸 美国-13
+  type: http
+  server: 149.34.248.65
+  port: 443
+- name: 🇺🇸 美国-14
+  type: http
+  server: 138.199.35.219
+  port: 9002
+- name: 🇺🇸 美国-15
+  type: http
+  server: 138.199.35.200
+  port: 9002
+- name: 🇺🇸 美国-16
+  type: http
+  server: 138.199.35.216
+  port: 9002
+- name: 🇺🇸 美国-17
+  type: http
+  server: 138.199.35.217
+  port: 9002
+- name: 🇺🇸 美国-18
+  type: http
+  server: 138.199.35.201
+  port: 9002
+- name: 🇺🇸 美国-19
+  type: http
+  server: 138.199.35.197
+  port: 9002
+- name: 🇺🇸 美国-20
+  type: http
+  server: 138.199.35.212
+  port: 9002
+- name: 🇺🇸 美国-21
+  type: http
+  server: 138.199.35.206
+  port: 9002
+- name: 🇺🇸 美国-22
+  type: http
+  server: 138.199.35.220
+  port: 9002
+- name: 🇺🇸 美国-23
+  type: http
+  server: 138.199.35.196
+  port: 9002
+- name: 🇺🇸 美国-24
+  type: http
+  server: 138.199.35.195
+  port: 9002
+- name: 🇺🇸 美国-25
+  type: socks5
+  server: 23.230.200.136
+  port: 62000
+- name: 🇺🇸 美国-26
+  type: socks5
+  server: 216.132.114.27
+  port: 62000
+- name: 🇺🇸 美国-27
+  type: http
+  server: 138.199.35.198
+  port: 9002
+- name: 🇺🇸 美国-28
+  type: http
+  server: 38.28.193.39
+  port: 443
+- name: 🇺🇸 美国-29
+  type: vless
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  servername: site.check-looks.space
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇺🇸 美国-30
+  type: http
+  server: 38.28.193.71
+  port: 443
+- name: 🇺🇸 美国-31
+  type: http
+  server: 38.95.111.226
+  port: 9443
+- name: 🇺🇸 美国-32
+  type: vless
+  server: 216.24.57.1
+  port: 2095
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇺🇸 美国-33
+  type: http
+  server: 154.26.192.123
+  port: 10988
+- name: 🇺🇸 美国-34
+  type: http
+  server: 24.142.229.178
+  port: 8090
+- name: 🇺🇸 美国-35
+  type: http
+  server: 137.175.22.41
+  port: 443
+- name: 🇺🇸 美国-36
+  type: vless
+  server: 104.24.197.20
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇺🇸 美国-37
+  type: vless
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇺🇸 美国-38
+  type: vless
+  server: 104.26.12.54
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇺🇸 美国-39
+  type: vless
+  server: 104.18.20.69
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇺🇸 美国-40
+  type: vless
+  server: 104.24.196.20
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇺🇸 美国-41
+  type: vmess
+  server: 69.84.182.49
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-42
+  type: vmess
+  server: 188.114.99.137
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-43
+  type: vless
+  server: 104.26.14.111
+  port: 2083
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-44
+  type: vless
+  server: 104.17.157.48
+  port: 2083
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-45
+  type: vless
+  server: 167.82.0.1
+  port: 80
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-46
+  type: trojan
+  server: 186.241.106.5
+  port: 443
+  password: ''
+  tls: true
+  servername: ''
+- name: 🇺🇸 美国-47
+  type: vmess
+  server: 141.101.115.136
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-48
+  type: vless
+  server: 104.21.51.196
+  port: 8443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-49
+  type: vless
+  server: 141.101.115.71
+  port: 8443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-50
+  type: vless
+  server: 162.159.253.41
+  port: 8443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-51
+  type: vmess
+  server: 104.21.89.181
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-52
+  type: vless
+  server: 104.19.33.237
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-53
+  type: vless
+  server: 104.21.84.217
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-54
+  type: vless
+  server: 104.21.56.8
+  port: 8443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-55
+  type: vless
+  server: 104.17.156.147
+  port: 8443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-56
+  type: vmess
+  server: 104.21.7.184
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-57
+  type: vless
+  server: 167.82.0.17
+  port: 80
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-58
+  type: vless
+  server: 162.159.254.3
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-59
+  type: vless
+  server: 104.19.64.105
+  port: 8443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-60
+  type: vless
+  server: 104.21.91.76
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-61
+  type: vless
+  server: 162.159.253.41
+  port: 2087
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-62
+  type: vmess
+  server: 104.16.0.0
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-63
+  type: vless
+  server: 104.21.66.69
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-64
+  type: vless
+  server: 104.18.32.47
+  port: 2096
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-65
+  type: vless
+  server: 104.21.62.195
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-66
+  type: vmess
+  server: 104.17.136.198
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-67
+  type: vless
+  server: 104.16.0.0
+  port: 8080
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-68
+  type: vmess
+  server: 104.21.43.81
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-69
+  type: vmess
+  server: 104.21.7.133
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-70
+  type: trojan
+  server: 104.21.83.220
+  port: 443
+  password: ''
+  tls: true
+  servername: ''
+- name: 🇺🇸 美国-71
+  type: vless
+  server: 104.21.33.59
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-72
+  type: vless
+  server: 104.16.117.43
+  port: 2083
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-73
+  type: vless
+  server: 104.26.6.159
+  port: 8443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-74
+  type: vmess
+  server: 104.18.42.54
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-75
+  type: vmess
+  server: 104.18.42.163
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-76
+  type: vmess
+  server: 104.17.147.222
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-77
+  type: vless
+  server: 104.17.145.145
+  port: 2083
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-78
+  type: vless
+  server: 47.89.186.170
+  port: 55861
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-79
+  type: vless
+  server: 104.17.121.71
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-80
+  type: vless
+  server: 170.114.46.6
+  port: 2096
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-81
+  type: vless
+  server: 104.16.72.110
+  port: 80
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-82
+  type: vless
+  server: 104.17.115.244
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-83
+  type: vmess
+  server: 104.21.3.52
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-84
+  type: hysteria2
+  server: 143.203.81.124
+  port: 443
+  password: ''
+  sni: ''
+- name: 🇺🇸 美国-85
+  type: vmess
+  server: 104.16.0.1
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-86
+  type: vmess
+  server: 104.24.0.1
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-87
+  type: vless
+  server: 104.24.24.104
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-88
+  type: vless
+  server: 104.19.28.32
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-89
+  type: vless
+  server: 199.232.78.158
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-90
+  type: vless
+  server: 104.16.240.57
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-91
+  type: vless
+  server: 104.17.145.43
+  port: 2083
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-92
+  type: vmess
+  server: 104.16.0.1
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-93
+  type: vless
+  server: 104.21.84.30
+  port: 2053
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-94
+  type: vless
+  server: 104.16.71.103
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-95
+  type: vmess
+  server: 104.27.0.1
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-96
+  type: vless
+  server: 104.17.139.193
+  port: 2083
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-97
+  type: vmess
+  server: 104.21.7.133
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-98
+  type: vless
+  server: 170.114.52.2
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-99
+  type: vmess
+  server: 141.193.213.20
+  port: 8443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇺🇸 美国-100
+  type: vless
+  server: 130.12.102.62
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇺🇸 美国-101
+  type: vless
+  server: 104.17.74.206
+  port: 8443
+  uuid: ''
+  tls: false
+- name: 🇩🇪 德国-1
+  type: vless
+  server: 170.62.194.101
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇩🇪 德国-2
+  type: ss
+  server: 151.242.31.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ''
+- name: 🇩🇪 德国-3
+  type: http
+  server: 158.173.154.5
+  port: 9002
+- name: 🇩🇪 德国-4
+  type: http
+  server: 158.173.154.1
+  port: 9002
+- name: 🇩🇪 德国-5
+  type: http
+  server: 149.36.50.1
+  port: 443
+- name: 🇩🇪 德国-6
+  type: http
+  server: 158.173.154.4
+  port: 9002
+- name: 🇩🇪 德国-7
+  type: ss
+  server: 151.242.31.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国-8
+  type: vless
+  server: 91.107.251.238
+  port: 443
+  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
+  tls: true
+  servername: 24c-48cf-8-de-d.vitaminp.ir
+- name: 🇩🇪 德国-9
+  type: vmess
+  server: 151.242.31.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: 🇩🇪 德国-10
+  type: vmess
+  server: 151.242.31.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: 🇩🇪 德国-11
+  type: vless
+  server: 170.62.194.104
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  tls: true
+  servername: anytype.io
+- name: 🇩🇪 德国-12
+  type: vless
+  server: 170.62.194.102
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  tls: true
+  servername: anytype.io
+- name: 🇩🇪 德国-13
+  type: http
+  server: 193.233.75.115
+  port: 443
+- name: 🇩🇪 德国-14
+  type: http
+  server: 130.17.13.234
+  port: 8443
+- name: 🇩🇪 德国-15
+  type: http
+  server: 159.69.94.125
+  port: 443
+- name: 🇩🇪 德国-16
+  type: http
+  server: 176.94.74.21
+  port: 443
+- name: 🇩🇪 德国-17
+  type: http
+  server: 158.173.154.3
+  port: 9002
+- name: 🇩🇪 德国-18
+  type: vless
+  server: 171.22.18.65
+  port: 443
+  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+  tls: true
+  servername: public.external.exit51.eclipsecore.is
+- name: 🇩🇪 德国-19
+  type: http
+  server: 135.136.0.98
+  port: 9443
+- name: 🇩🇪 德国-20
+  type: vless
+  server: 217.60.193.1
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇩🇪 德国-21
+  type: vless
+  server: 2.26.54.230
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇩🇪 德国-22
+  type: hysteria2
+  server: 87.120.84.189
+  port: 443
+  password: ''
+  sni: ''
+- name: 🇩🇪 德国-23
+  type: vless
+  server: 104.224.47.81
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇩🇪 德国-24
+  type: vless
+  server: 153.52.85.198
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇩🇪 德国-25
+  type: vless
+  server: 153.56.231.249
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇩🇪 德国-26
+  type: hysteria2
+  server: 18.192.48.56
+  port: 443
+  password: ''
+  sni: ''
+- name: 🇩🇪 德国-27
+  type: hysteria2
+  server: 177.3.221.167
+  port: 443
+  password: ''
+  sni: ''
+- name: 🇩🇪 德国-28
+  type: vless
+  server: 191.44.108.249
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇩🇪 德国-29
+  type: vless
+  server: 159.195.22.155
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇩🇪 德国-30
+  type: vless
+  server: 185.255.115.103
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇩🇪 德国-31
+  type: hysteria2
+  server: 45.139.196.60
+  port: 443
+  password: ''
+  sni: ''
+- name: 🇩🇪 德国-32
+  type: vless
+  server: 152.53.236.22
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇩🇪 德国-33
+  type: hysteria2
+  server: 194.180.188.97
+  port: 8443
+  password: ''
+  sni: ''
+- name: 🇩🇪 德国-34
+  type: hysteria2
+  server: 91.107.150.74
+  port: 443
+  password: ''
+  sni: ''
+- name: 🇩🇪 德国-35
+  type: vless
+  server: 147.45.197.233
+  port: 2053
+  uuid: ''
+  tls: false
+- name: 🇩🇪 德国-36
+  type: vless
+  server: 18.66.102.11
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-1
+  type: vless
+  server: 172.67.68.157
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 LOCAL-2
+  type: http
+  server: 172.64.69.89
+  port: 443
+- name: 🌍 LOCAL-3
+  type: vless
+  server: 172.105.197.24
+  port: 443
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 LOCAL-4
+  type: vless
+  server: 172.233.129.172
+  port: 443
+  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 LOCAL-5
+  type: vless
+  server: 172.235.32.253
+  port: 443
+  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 LOCAL-6
+  type: vless
+  server: 172.236.241.130
+  port: 443
+  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 LOCAL-7
+  type: vless
+  server: 172.235.51.71
+  port: 443
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 LOCAL-8
+  type: vless
+  server: 172.66.140.62
+  port: 2052
+  uuid: 96ad8fa3-d944-46f9-a401-b29704b11cdd
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 LOCAL-9
+  type: vless
+  server: 172.67.187.219
+  port: 2052
+  uuid: 96ad8fa3-d944-46f9-a401-b29704b11cdd
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 LOCAL-10
+  type: http
+  server: 172.64.68.89
+  port: 443
+- name: 🌍 LOCAL-11
+  type: vmess
+  server: 172.67.190.164
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 LOCAL-12
+  type: vless
+  server: 172.67.66.177
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 LOCAL-13
+  type: vmess
+  server: 172.66.0.1
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 LOCAL-14
+  type: vmess
+  server: 172.64.229.21
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 LOCAL-15
+  type: vless
+  server: 172.64.52.30
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-16
+  type: vless
+  server: 172.64.79.63
+  port: 2096
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-17
+  type: vmess
+  server: 172.67.152.183
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 LOCAL-18
+  type: vless
+  server: 172.66.0.162
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-19
+  type: vmess
+  server: 172.64.145.93
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 LOCAL-20
+  type: vless
+  server: 172.67.74.177
+  port: 2083
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-21
+  type: vless
+  server: 172.64.150.205
+  port: 2083
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-22
+  type: vless
+  server: 172.67.192.112
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-23
+  type: vless
+  server: 172.64.53.227
+  port: 2087
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-24
+  type: vmess
+  server: 172.67.187.145
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🌍 LOCAL-25
+  type: vless
+  server: 172.64.147.137
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-26
+  type: vless
+  server: 172.64.150.28
+  port: 2082
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-27
+  type: vless
+  server: 172.67.118.45
+  port: 2052
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-28
+  type: vless
+  server: 172.66.47.45
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-29
+  type: vless
+  server: 172.64.155.209
+  port: 8443
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-30
+  type: vless
+  server: 172.64.146.138
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-31
+  type: vless
+  server: 172.67.175.34
+  port: 8443
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-32
+  type: vless
+  server: 172.64.52.173
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-33
+  type: vless
+  server: 172.64.150.13
+  port: 2083
+  uuid: ''
+  tls: false
+- name: 🌍 LOCAL-34
+  type: vless
+  server: 172.237.120.201
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇹🇭 泰国-1
+  type: socks5
+  server: 103.14.164.126
+  port: 42000
+- name: 🇹🇭 泰国-2
+  type: socks5
+  server: 103.13.213.185
+  port: 42000
+- name: 🇹🇭 泰国-3
+  type: socks5
+  server: 45.201.39.74
+  port: 62000
+- name: 🇹🇭 泰国-4
+  type: socks5
+  server: 87.81.70.250
+  port: 42000
+- name: 🇹🇭 泰国-5
+  type: socks5
+  server: 87.84.49.206
+  port: 62000
+- name: 🇹🇭 泰国-6
+  type: socks5
+  server: 103.14.164.30
+  port: 42000
+- name: 🇹🇭 泰国-7
+  type: socks5
+  server: 109.66.136.35
+  port: 62000
+- name: 🇹🇭 泰国-8
+  type: socks5
+  server: 87.81.70.159
+  port: 42000
+- name: 🇹🇭 泰国-9
+  type: socks5
+  server: 87.84.49.245
+  port: 62000
+- name: 🇹🇭 泰国-10
+  type: socks5
+  server: 103.14.164.202
+  port: 42000
+- name: 🇹🇭 泰国-11
+  type: socks5
+  server: 109.66.135.179
+  port: 62000
+- name: 🇹🇭 泰国-12
+  type: socks5
+  server: 87.84.49.140
+  port: 62000
+- name: 🇹🇭 泰国-13
+  type: socks5
+  server: 87.81.70.254
+  port: 42000
+- name: 🇹🇭 泰国-14
+  type: socks5
+  server: 87.81.71.89
+  port: 42000
+- name: 🇹🇭 泰国-15
+  type: socks5
+  server: 109.66.136.234
+  port: 62000
+- name: 🇹🇭 泰国-16
+  type: socks5
+  server: 87.83.236.160
+  port: 62000
+- name: 🇹🇭 泰国-17
+  type: socks5
+  server: 151.246.108.70
+  port: 42000
+- name: 🇹🇭 泰国-18
+  type: socks5
+  server: 102.129.139.224
+  port: 42000
+- name: 🇹🇭 泰国-19
+  type: socks5
+  server: 151.246.109.158
+  port: 42000
+- name: 🇹🇭 泰国-20
+  type: socks5
+  server: 87.81.70.239
+  port: 42000
+- name: 🇹🇭 泰国-21
+  type: socks5
+  server: 151.246.108.69
+  port: 42000
+- name: 🇹🇭 泰国-22
+  type: socks5
+  server: 151.246.90.253
+  port: 42000
+- name: 🇹🇭 泰国-23
+  type: socks5
+  server: 151.246.109.86
+  port: 42000
+- name: 🇹🇭 泰国-24
+  type: socks5
+  server: 87.83.236.228
+  port: 62000
+- name: 🇹🇭 泰国-25
+  type: socks5
+  server: 109.66.136.242
+  port: 62000
+- name: 🇹🇭 泰国-26
+  type: socks5
+  server: 109.66.136.194
+  port: 62000
+- name: 🇳🇱 荷兰-1
+  type: vless
+  server: 91.196.163.185
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  tls: true
+  servername: uk1.connectsuite.org
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇳🇱 荷兰-2
+  type: vless
+  server: 187.55.160.9
+  port: 443
+  uuid: 25b55b5a-e100-4b46-a77d-7ce4af6fb721
+  tls: true
+  servername: alder-fen.cdn.cachefleet.com
+- name: 🇳🇱 荷兰-3
+  type: http
+  server: 149.36.51.129
+  port: 443
+- name: 🇳🇱 荷兰-4
+  type: http
+  server: 84.17.47.125
+  port: 9002
+- name: 🇳🇱 荷兰-5
+  type: http
+  server: 84.17.47.123
+  port: 9002
+- name: 🇳🇱 荷兰-6
+  type: http
+  server: 84.17.47.148
+  port: 9002
+- name: 🇳🇱 荷兰-7
+  type: http
+  server: 84.17.47.147
+  port: 9002
+- name: 🇳🇱 荷兰-8
+  type: http
+  server: 84.17.47.149
+  port: 9002
+- name: 🇳🇱 荷兰-9
+  type: http
+  server: 84.17.47.124
+  port: 9002
+- name: 🇳🇱 荷兰-10
+  type: vless
+  server: 130.49.10.9
+  port: 443
+  uuid: f3e40c6c-3c0f-ef22-2e85-cafe6ecc8242
+  tls: true
+  servername: www.hp.com
+- name: 🇳🇱 荷兰-11
+  type: vless
+  server: 187.55.160.223
+  port: 443
+  uuid: 28e7f072-ea37-4f8b-b37a-73c5b5808b84
+  tls: true
+  servername: thistle-reach.cdn.cachefleet.com
+- name: 🇳🇱 荷兰-12
+  type: vmess
+  server: 82.23.165.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: 🇳🇱 荷兰-13
+  type: vless
+  server: 213.152.171.12
+  port: 30001
+  uuid: 01d94c01-2b35-4449-a374-e4bceb202a3e
+  tls: true
+  servername: mama7a.baklajann.ru
+- name: 🇳🇱 荷兰-14
+  type: http
+  server: 84.17.47.146
+  port: 9002
+- name: 🇳🇱 荷兰-15
+  type: vless
+  server: 68.164.173.83
+  port: 2083
+  uuid: c43dd787-b10a-42cc-9209-8e0e8d3c385f
+  tls: false
+- name: 🇳🇱 荷兰-16
+  type: vmess
+  server: 89.150.35.155
+  port: 443
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇳🇱 荷兰-17
+  type: vless
+  server: 188.164.248.216
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇳🇱 荷兰-18
+  type: vless
+  server: 13.141.36.63
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇳🇱 荷兰-19
+  type: vless
+  server: 89.105.197.203
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇳🇱 荷兰-20
+  type: vless
+  server: 195.206.235.202
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇳🇱 荷兰-21
+  type: hysteria2
+  server: 5.255.102.165
+  port: 443
+  password: ''
+  sni: ''
+- name: 🇳🇱 荷兰-22
+  type: hysteria2
+  server: 86.105.252.115
+  port: 80
+  password: ''
+  sni: ''
+- name: 🇳🇱 荷兰-23
+  type: vless
+  server: 213.130.137.80
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇳🇱 荷兰-24
+  type: vless
+  server: 9.163.235.73
+  port: 2083
+  uuid: ''
+  tls: false
+- name: 🇷🇴 罗马尼亚-1
+  type: http
+  server: 193.176.84.26
+  port: 9002
+- name: 🇷🇴 罗马尼亚-2
+  type: http
+  server: 193.176.84.40
+  port: 9002
+- name: 🇷🇴 罗马尼亚-3
+  type: http
+  server: 193.176.84.22
+  port: 9002
+- name: 🇷🇴 罗马尼亚-4
+  type: http
+  server: 193.176.84.24
+  port: 9002
+- name: 🇷🇴 罗马尼亚-5
+  type: http
+  server: 193.176.84.23
+  port: 9002
+- name: 🇷🇴 罗马尼亚-6
+  type: http
+  server: 193.176.84.37
+  port: 9002
+- name: 🇷🇴 罗马尼亚-7
+  type: http
+  server: 193.176.84.16
+  port: 9002
+- name: 🇷🇴 罗马尼亚-8
+  type: http
+  server: 193.176.84.27
+  port: 9002
+- name: 🇷🇴 罗马尼亚-9
+  type: http
+  server: 193.176.84.19
+  port: 9002
+- name: 🇷🇴 罗马尼亚-10
+  type: http
+  server: 193.176.84.34
+  port: 9002
+- name: 🇷🇴 罗马尼亚-11
+  type: http
+  server: 193.176.84.32
+  port: 9002
+- name: 🇷🇴 罗马尼亚-12
+  type: http
+  server: 193.176.84.25
+  port: 9002
+- name: 🇷🇴 罗马尼亚-13
+  type: http
+  server: 193.176.84.36
+  port: 9002
+- name: 🇷🇴 罗马尼亚-14
+  type: http
+  server: 193.176.84.35
+  port: 9002
+- name: 🇷🇴 罗马尼亚-15
+  type: http
+  server: 193.176.84.31
+  port: 9002
+- name: 🇷🇴 罗马尼亚-16
+  type: http
+  server: 193.176.84.39
+  port: 9002
+- name: 🇷🇴 罗马尼亚-17
+  type: http
+  server: 193.176.84.33
+  port: 9002
+- name: 🇷🇴 罗马尼亚-18
+  type: hysteria2
+  server: 72.5.43.195
+  port: 443
+  password: ''
+  sni: ''
+- name: 🇨🇦 加拿大-1
+  type: vless
+  server: 178.93.212.133
+  port: 52014
+  uuid: ''
+  tls: false
+- name: 🇨🇦 加拿大-2
+  type: vless
+  server: 178.93.212.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+- name: 🇨🇦 加拿大-3
+  type: vmess
+  server: 178.93.212.215
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: 🇨🇦 加拿大-4
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  tls: true
+  servername: h3.1xu.ccwu.cc
+- name: 🇨🇦 加拿大-5
+  type: vless
+  server: 162.159.34.128
+  port: 8443
+  uuid: ''
+  tls: false
+- name: 🇨🇦 加拿大-6
+  type: vless
+  server: 188.114.97.6
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇨🇦 加拿大-7
+  type: vless
+  server: 162.159.152.118
+  port: 2083
+  uuid: ''
+  tls: false
+- name: 🇨🇦 加拿大-8
+  type: vmess
+  server: 162.159.130.234
+  port: 2083
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇨🇦 加拿大-9
+  type: vless
+  server: 151.101.0.1
+  port: 80
+  uuid: ''
+  tls: false
+- name: 🇨🇦 加拿大-10
+  type: vless
+  server: 151.101.66.219
+  port: 80
+  uuid: ''
+  tls: false
+- name: 🇨🇦 加拿大-11
+  type: vless
+  server: 199.232.197.131
+  port: 80
+  uuid: ''
+  tls: false
+- name: 🇨🇦 加拿大-12
+  type: vless
+  server: 188.114.97.6
+  port: 8080
+  uuid: ''
+  tls: false
+- name: 🇨🇦 加拿大-13
+  type: vless
+  server: 162.159.36.5
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇨🇦 加拿大-14
+  type: vmess
+  server: 188.114.97.6
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇨🇦 加拿大-15
+  type: vmess
+  server: 188.114.96.19
+  port: 80
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇯🇵 日本-1
+  type: vless
+  server: 139.162.91.182
+  port: 443
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇯🇵 日本-2
+  type: vless
+  server: 139.162.91.209
+  port: 443
+  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇯🇵 日本-3
+  type: vless
+  server: 139.162.91.137
+  port: 443
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇯🇵 日本-4
+  type: vless
+  server: 139.162.91.235
+  port: 443
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇯🇵 日本-5
+  type: vless
+  server: 45.76.100.165
+  port: 443
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇯🇵 日本-6
+  type: socks5
+  server: 103.248.150.66
+  port: 42000
+- name: 🇯🇵 日本-7
+  type: socks5
+  server: 103.248.150.50
+  port: 42000
+- name: 🇯🇵 日本-8
+  type: http
+  server: 14.137.237.91
+  port: 443
+- name: 🇯🇵 日本-9
+  type: socks5
+  server: 103.248.150.166
+  port: 42000
+- name: 🇯🇵 日本-10
+  type: socks5
+  server: 103.248.150.238
+  port: 42000
+- name: 🇯🇵 日本-11
+  type: vless
+  server: 45.63.127.213
+  port: 443
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇯🇵 日本-12
+  type: vless
+  server: 139.162.91.247
+  port: 443
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  tls: true
+  servername: itunes.apple.com
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇯🇵 日本-13
+  type: vmess
+  server: 140.83.57.20
+  port: 13118
+  uuid: ''
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+- name: 🇸🇬 新加坡-1
+  type: http
+  server: 66.42.49.247
+  port: 8443
+- name: 🇸🇬 新加坡-2
+  type: socks5
+  server: 66.80.2.252
+  port: 62000
+- name: 🇸🇬 新加坡-3
+  type: http
+  server: 185.250.38.135
+  port: 443
+- name: 🇸🇬 新加坡-4
+  type: http
+  server: 154.26.139.24
+  port: 443
+- name: 🇸🇬 新加坡-5
+  type: http
+  server: 154.26.138.78
+  port: 443
+- name: 🇸🇬 新加坡-6
+  type: http
+  server: 154.26.138.253
+  port: 443
+- name: 🇸🇬 新加坡-7
+  type: http
+  server: 149.88.99.209
+  port: 9443
+- name: 🇸🇬 新加坡-8
+  type: http
+  server: 154.26.138.233
+  port: 443
+- name: 🇸🇬 新加坡-9
+  type: ss
+  server: 43.106.81.90
+  port: 443
+  cipher: aes-256-gcm
+  password: ''
+- name: 🇸🇬 新加坡-10
+  type: hysteria2
+  server: 13.229.106.122
+  port: 443
+  password: ''
+  sni: ''
+- name: 🇫🇷 法国-1
+  type: http
+  server: 149.102.245.65
+  port: 443
+- name: 🇫🇷 法国-2
+  type: http
+  server: 87.98.174.157
+  port: 6103
+- name: 🇫🇷 法国-3
+  type: vless
+  server: 138.124.78.116
+  port: 8444
+  uuid: 64408419-5547-4e86-a5f9-0a7348e7ca79
+  tls: true
+  servername: ger.crovani.com
+- name: 🇫🇷 法国-4
+  type: http
+  server: 82.64.255.151
+  port: 443
+- name: 🇫🇷 法国-5
+  type: http
+  server: 141.94.16.250
+  port: 443
+- name: 🇫🇷 法国-6
+  type: socks5
+  server: 144.56.22.78
+  port: 42000
+- name: 🇫🇷 法国-7
+  type: trojan
+  server: 217.69.2.107
+  port: 443
+  password: ''
+  tls: true
+  servername: ''
+- name: 🇫🇷 法国-8
+  type: vless
+  server: 5.157.51.171
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇲🇽 墨西哥-1
+  type: socks5
+  server: 144.225.47.106
+  port: 42000
+- name: 🇲🇽 墨西哥-2
+  type: socks5
+  server: 144.225.47.8
+  port: 42000
+- name: 🇲🇽 墨西哥-3
+  type: socks5
+  server: 144.225.47.161
+  port: 42000
+- name: 🇲🇽 墨西哥-4
+  type: socks5
+  server: 144.225.47.82
+  port: 42000
+- name: 🇲🇽 墨西哥-5
+  type: socks5
+  server: 144.225.47.68
+  port: 42000
+- name: 🇲🇽 墨西哥-6
+  type: socks5
+  server: 72.57.228.87
+  port: 62000
+- name: 🇲🇽 墨西哥-7
+  type: socks5
+  server: 94.194.166.52
+  port: 42000
+- name: 🇵🇱 波兰-1
+  type: vless
+  server: 212.2.39.52
+  port: 443
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  tls: true
+  servername: 8d3887t.nl25.h1clayd.shop
+- name: 🇵🇱 波兰-2
+  type: vless
+  server: 160.21.150.180
+  port: 2083
+  uuid: e3a869b9-b2cd-4070-a209-0e7ada53de9c
+  tls: false
+- name: 🇵🇱 波兰-3
+  type: vless
+  server: 83.168.71.216
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇵🇱 波兰-4
+  type: hysteria2
+  server: 217.60.33.215
+  port: 443
+  password: ''
+  sni: ''
+- name: 🇵🇱 波兰-5
+  type: vless
+  server: 146.59.18.234
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇵🇱 波兰-6
+  type: vless
+  server: 2.26.148.70
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇵🇱 波兰-7
+  type: vless
+  server: 191.217.253.12
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇷🇺 俄罗斯-1
+  type: vless
+  server: 185.86.145.82
+  port: 52831
+  uuid: 45521cbb-5812-4fa2-ae40-e714487f7986
+  tls: true
+  servername: origin.mtrxnet.click
+- name: 🇷🇺 俄罗斯-2
+  type: vless
+  server: 129.101.106.233
+  port: 8443
+  uuid: ''
+  tls: false
+- name: 🇷🇺 俄罗斯-3
+  type: vless
+  server: 45.92.143.216
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇷🇺 俄罗斯-4
+  type: vless
+  server: 196.240.4.22
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇷🇺 俄罗斯-5
+  type: vless
+  server: 95.129.236.252
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇷🇺 俄罗斯-6
+  type: vless
+  server: 185.242.18.117
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇻🇳 越南-1
+  type: socks5
+  server: 221.133.22.51
+  port: 62000
+- name: 🇻🇳 越南-2
+  type: socks5
+  server: 103.184.113.190
+  port: 62000
+- name: 🇻🇳 越南-3
+  type: socks5
+  server: 103.184.113.84
+  port: 62000
+- name: 🇻🇳 越南-4
+  type: socks5
+  server: 221.133.22.195
+  port: 62000
+- name: 🇻🇳 越南-5
+  type: socks5
+  server: 103.184.113.236
+  port: 62000
+- name: 🇻🇳 越南-6
+  type: socks5
+  server: 103.184.113.164
+  port: 62000
+- name: 🇸🇪 瑞典-1
+  type: vmess
+  server: 151.247.88.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  tls: true
+- name: 🇸🇪 瑞典-2
+  type: vless
+  server: 136.148.213.56
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇸🇪 瑞典-3
+  type: hysteria2
+  server: 2.27.23.242
+  port: 443
+  password: ''
+  sni: ''
+- name: 🇸🇪 瑞典-4
+  type: vless
+  server: 94.185.83.38
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇮🇩 印尼-1
+  type: socks5
+  server: 202.155.99.119
+  port: 62000
+- name: 🇮🇩 印尼-2
+  type: socks5
+  server: 202.155.99.222
+  port: 62000
+- name: 🇮🇩 印尼-3
+  type: socks5
+  server: 198.87.102.86
+  port: 62000
+- name: 🇮🇩 印尼-4
+  type: socks5
+  server: 203.84.138.59
+  port: 62000
+- name: 🇫🇮 芬兰-1
+  type: vless
+  server: 144.31.7.224
+  port: 443
+  uuid: 9e5ca0ff-2d8d-139b-9e4f-c3a82231cfc2
+  tls: true
+  servername: fin5.starmy.store
+- name: 🇫🇮 芬兰-2
+  type: vless
+  server: 164.5.225.125
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+- name: 🇫🇮 芬兰-3
+  type: hysteria2
+  server: 95.217.96.131
+  port: 52000
+  password: ''
+  sni: ''
+- name: 🌍 BY-1
+  type: vless
+  server: 95.128.71.79
+  port: 14430
+  uuid: ''
+  tls: false
+- name: 🌍 BY-2
+  type: vless
+  server: 178.172.227.124
+  port: 10443
+  uuid: ''
+  tls: false
+- name: 🌍 BY-3
+  type: vless
+  server: 178.172.227.124
+  port: 14430
+  uuid: ''
+  tls: false
+- name: 🇮🇱 以色列-1
+  type: vless
+  server: 109.66.98.59
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇮🇱 以色列-2
+  type: vless
+  server: 109.66.98.89
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇮🇱 以色列-3
+  type: vless
+  server: 64.176.166.143
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇬🇧 英国-1
+  type: http
+  server: 212.102.63.31
+  port: 443
+- name: 🇬🇧 英国-2
+  type: vless
+  server: 57.129.137.212
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇦🇺 澳大利亚-1
+  type: http
+  server: 103.62.50.130
+  port: 443
+- name: 🇦🇺 澳大利亚-2
+  type: http
+  server: 103.1.212.242
+  port: 443
+- name: 🇧🇪 比利时-1
+  type: http
+  server: 146.70.123.98
+  port: 443
+- name: 🇧🇪 比利时-2
+  type: vmess
+  server: 82.152.192.45
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: 🇮🇪 爱尔兰-1
+  type: http
+  server: 34.249.214.108
+  port: 443
+- name: 🇮🇪 爱尔兰-2
+  type: http
+  server: 18.200.158.139
+  port: 443
+- name: 🇮🇹 意大利-1
+  type: ss
+  server: 91.201.65.122
+  port: 9002
+  cipher: aes-256-cfb
+  password: b8KkNDjEd5QqFyRm
+- name: 🇮🇹 意大利-2
+  type: vmess
+  server: 185.164.175.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+- name: 🇨🇭 瑞士-1
+  type: http
+  server: 149.88.27.33
+  port: 9443
+- name: 🇨🇭 瑞士-2
+  type: vless
+  server: 74.161.152.237
+  port: 2083
+  uuid: ''
+  tls: false
+- name: 🇬🇷 希腊-1
+  type: http
+  server: 149.22.85.65
+  port: 443
+- name: 🇬🇷 希腊-2
+  type: http
+  server: 149.22.85.78
+  port: 443
+- name: 🇵🇭 菲律宾-1
+  type: socks5
+  server: 103.18.230.166
+  port: 42000
+- name: 🇵🇭 菲律宾-2
+  type: socks5
+  server: 103.18.230.167
+  port: 42000
+- name: 🌍 SA-1
+  type: vless
+  server: 91.209.253.229
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🌍 SA-2
+  type: vless
+  server: 91.209.253.109
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇨🇿 捷克-1
+  type: http
+  server: 185.216.35.66
+  port: 443
+- name: 🌍 EC-1
+  type: http
+  server: 38.165.231.71
+  port: 9443
+- name: 🌍 BA-1
+  type: http
+  server: 185.164.35.16
+  port: 9443
+- name: 🌍 CN-1
+  type: vmess
+  server: 120.48.133.162
+  port: 10086
+  uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🌍 CR-1
+  type: vless
+  server: 190.93.247.155
+  port: 2052
+  uuid: 9e163d37-7514-4c12-9749-51cc91a31bf0
+  tls: false
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇭🇰 香港-1
+  type: hysteria2
+  server: 43.103.2.53
+  port: 443
+  password: ''
+  sni: ''
+- name: 🌍 CY-1
+  type: vless
+  server: 104.239.72.33
+  port: 2087
+  uuid: ''
+  tls: false
+- name: 🌍 LT-1
+  type: vless
+  server: 88.119.176.24
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇪🇸 西班牙-1
+  type: vless
+  server: 68.221.177.135
+  port: 2083
+  uuid: ''
+  tls: false
+- name: 🌍 NE-1
+  type: vless
+  server: 196.196.148.227
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇹🇼 台湾-1
+  type: hysteria2
+  server: 103.246.219.152
+  port: 443
+  password: ''
+  sni: ''
+- name: 🌍 LU-1
+  type: vless
+  server: 85.234.84.227
+  port: 443
+  uuid: ''
+  tls: false
+- name: 🇹🇷 土耳其-1
+  type: vless
+  server: 87.120.106.147
+  port: 443
+  uuid: ''
+  tls: false
+proxy-groups:
+- name: 🚀 节点选择
+  type: select
+  proxies:
+  - 🌍 XX
+  - 🇺🇸 美国
+  - 🇩🇪 德国
+  - 🌍 LOCAL
+  - 🇹🇭 泰国
+  - 🇳🇱 荷兰
+  - 🇷🇴 罗马尼亚
+  - 🇨🇦 加拿大
+  - 🇯🇵 日本
+  - 🇸🇬 新加坡
+  - 🇫🇷 法国
+  - 🇲🇽 墨西哥
+  - 🇵🇱 波兰
+  - 🇷🇺 俄罗斯
+  - 🇻🇳 越南
+  - 🇸🇪 瑞典
+  - 🇮🇩 印尼
+  - 🇫🇮 芬兰
+  - 🌍 BY
+  - 🇮🇱 以色列
+  - 🇬🇧 英国
+  - 🇦🇺 澳大利亚
+  - 🇧🇪 比利时
+  - 🇮🇪 爱尔兰
+  - 🇮🇹 意大利
+  - 🇨🇭 瑞士
+  - 🇬🇷 希腊
+  - 🇵🇭 菲律宾
+  - 🌍 SA
+  - 🇨🇿 捷克
+  - 🌍 EC
+  - 🌍 BA
+  - 🌍 CN
+  - 🌍 CR
+  - 🇭🇰 香港
+  - 🌍 CY
+  - 🌍 LT
+  - 🇪🇸 西班牙
+  - 🌍 NE
+  - 🇹🇼 台湾
+  - 🌍 LU
+  - 🇹🇷 土耳其
+- name: 🌍 XX
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🌍 XX-1
+  - 🌍 XX-2
+  - 🌍 XX-3
+  - 🌍 XX-4
+  - 🌍 XX-5
+  - 🌍 XX-6
+  - 🌍 XX-7
+  - 🌍 XX-8
+  - 🌍 XX-9
+  - 🌍 XX-10
+  - 🌍 XX-11
+  - 🌍 XX-12
+  - 🌍 XX-13
+  - 🌍 XX-14
+  - 🌍 XX-15
+  - 🌍 XX-16
+  - 🌍 XX-17
+  - 🌍 XX-18
+  - 🌍 XX-19
+  - 🌍 XX-20
+  - 🌍 XX-21
+  - 🌍 XX-22
+  - 🌍 XX-23
+  - 🌍 XX-24
+  - 🌍 XX-25
+  - 🌍 XX-26
+  - 🌍 XX-27
+  - 🌍 XX-28
+  - 🌍 XX-29
+  - 🌍 XX-30
+  - 🌍 XX-31
+  - 🌍 XX-32
+  - 🌍 XX-33
+  - 🌍 XX-34
+  - 🌍 XX-35
+  - 🌍 XX-36
+  - 🌍 XX-37
+  - 🌍 XX-38
+  - 🌍 XX-39
+  - 🌍 XX-40
+  - 🌍 XX-41
+  - 🌍 XX-42
+  - 🌍 XX-43
+  - 🌍 XX-44
+  - 🌍 XX-45
+  - 🌍 XX-46
+  - 🌍 XX-47
+  - 🌍 XX-48
+  - 🌍 XX-49
+  - 🌍 XX-50
+  - 🌍 XX-51
+  - 🌍 XX-52
+  - 🌍 XX-53
+  - 🌍 XX-54
+  - 🌍 XX-55
+  - 🌍 XX-56
+  - 🌍 XX-57
+  - 🌍 XX-58
+  - 🌍 XX-59
+  - 🌍 XX-60
+  - 🌍 XX-61
+  - 🌍 XX-62
+  - 🌍 XX-63
+  - 🌍 XX-64
+  - 🌍 XX-65
+  - 🌍 XX-66
+  - 🌍 XX-67
+  - 🌍 XX-68
+  - 🌍 XX-69
+  - 🌍 XX-70
+  - 🌍 XX-71
+  - 🌍 XX-72
+  - 🌍 XX-73
+  - 🌍 XX-74
+  - 🌍 XX-75
+  - 🌍 XX-76
+  - 🌍 XX-77
+  - 🌍 XX-78
+  - 🌍 XX-79
+  - 🌍 XX-80
+  - 🌍 XX-81
+  - 🌍 XX-82
+  - 🌍 XX-83
+  - 🌍 XX-84
+  - 🌍 XX-85
+  - 🌍 XX-86
+  - 🌍 XX-87
+  - 🌍 XX-88
+  - 🌍 XX-89
+  - 🌍 XX-90
+  - 🌍 XX-91
+  - 🌍 XX-92
+  - 🌍 XX-93
+  - 🌍 XX-94
+  - 🌍 XX-95
+  - 🌍 XX-96
+  - 🌍 XX-97
+  - 🌍 XX-98
+  - 🌍 XX-99
+  - 🌍 XX-100
+  - 🌍 XX-101
+  - 🌍 XX-102
+  - 🌍 XX-103
+  - 🌍 XX-104
+  - 🌍 XX-105
+  - 🌍 XX-106
+  - 🌍 XX-107
+  - 🌍 XX-108
+  - 🌍 XX-109
+  - 🌍 XX-110
+  - 🌍 XX-111
+  - 🌍 XX-112
+  - 🌍 XX-113
+  - 🌍 XX-114
+  - 🌍 XX-115
+  - 🌍 XX-116
+  - 🌍 XX-117
+  - 🌍 XX-118
+  - 🌍 XX-119
+  - 🌍 XX-120
+  - 🌍 XX-121
+  - 🌍 XX-122
+  - 🌍 XX-123
+  - 🌍 XX-124
+  - 🌍 XX-125
+  - 🌍 XX-126
+  - 🌍 XX-127
+  - 🌍 XX-128
+  - 🌍 XX-129
+  - 🌍 XX-130
+  - 🌍 XX-131
+  - 🌍 XX-132
+  - 🌍 XX-133
+- name: 🇺🇸 美国
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇺🇸 美国-1
+  - 🇺🇸 美国-2
+  - 🇺🇸 美国-3
+  - 🇺🇸 美国-4
+  - 🇺🇸 美国-5
+  - 🇺🇸 美国-6
+  - 🇺🇸 美国-7
+  - 🇺🇸 美国-8
+  - 🇺🇸 美国-9
+  - 🇺🇸 美国-10
+  - 🇺🇸 美国-11
+  - 🇺🇸 美国-12
+  - 🇺🇸 美国-13
+  - 🇺🇸 美国-14
+  - 🇺🇸 美国-15
+  - 🇺🇸 美国-16
+  - 🇺🇸 美国-17
+  - 🇺🇸 美国-18
+  - 🇺🇸 美国-19
+  - 🇺🇸 美国-20
+  - 🇺🇸 美国-21
+  - 🇺🇸 美国-22
+  - 🇺🇸 美国-23
+  - 🇺🇸 美国-24
+  - 🇺🇸 美国-25
+  - 🇺🇸 美国-26
+  - 🇺🇸 美国-27
+  - 🇺🇸 美国-28
+  - 🇺🇸 美国-29
+  - 🇺🇸 美国-30
+  - 🇺🇸 美国-31
+  - 🇺🇸 美国-32
+  - 🇺🇸 美国-33
+  - 🇺🇸 美国-34
+  - 🇺🇸 美国-35
+  - 🇺🇸 美国-36
+  - 🇺🇸 美国-37
+  - 🇺🇸 美国-38
+  - 🇺🇸 美国-39
+  - 🇺🇸 美国-40
+  - 🇺🇸 美国-41
+  - 🇺🇸 美国-42
+  - 🇺🇸 美国-43
+  - 🇺🇸 美国-44
+  - 🇺🇸 美国-45
+  - 🇺🇸 美国-46
+  - 🇺🇸 美国-47
+  - 🇺🇸 美国-48
+  - 🇺🇸 美国-49
+  - 🇺🇸 美国-50
+  - 🇺🇸 美国-51
+  - 🇺🇸 美国-52
+  - 🇺🇸 美国-53
+  - 🇺🇸 美国-54
+  - 🇺🇸 美国-55
+  - 🇺🇸 美国-56
+  - 🇺🇸 美国-57
+  - 🇺🇸 美国-58
+  - 🇺🇸 美国-59
+  - 🇺🇸 美国-60
+  - 🇺🇸 美国-61
+  - 🇺🇸 美国-62
+  - 🇺🇸 美国-63
+  - 🇺🇸 美国-64
+  - 🇺🇸 美国-65
+  - 🇺🇸 美国-66
+  - 🇺🇸 美国-67
+  - 🇺🇸 美国-68
+  - 🇺🇸 美国-69
+  - 🇺🇸 美国-70
+  - 🇺🇸 美国-71
+  - 🇺🇸 美国-72
+  - 🇺🇸 美国-73
+  - 🇺🇸 美国-74
+  - 🇺🇸 美国-75
+  - 🇺🇸 美国-76
+  - 🇺🇸 美国-77
+  - 🇺🇸 美国-78
+  - 🇺🇸 美国-79
+  - 🇺🇸 美国-80
+  - 🇺🇸 美国-81
+  - 🇺🇸 美国-82
+  - 🇺🇸 美国-83
+  - 🇺🇸 美国-84
+  - 🇺🇸 美国-85
+  - 🇺🇸 美国-86
+  - 🇺🇸 美国-87
+  - 🇺🇸 美国-88
+  - 🇺🇸 美国-89
+  - 🇺🇸 美国-90
+  - 🇺🇸 美国-91
+  - 🇺🇸 美国-92
+  - 🇺🇸 美国-93
+  - 🇺🇸 美国-94
+  - 🇺🇸 美国-95
+  - 🇺🇸 美国-96
+  - 🇺🇸 美国-97
+  - 🇺🇸 美国-98
+  - 🇺🇸 美国-99
+  - 🇺🇸 美国-100
+  - 🇺🇸 美国-101
+- name: 🇩🇪 德国
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇩🇪 德国-1
+  - 🇩🇪 德国-2
+  - 🇩🇪 德国-3
+  - 🇩🇪 德国-4
+  - 🇩🇪 德国-5
+  - 🇩🇪 德国-6
+  - 🇩🇪 德国-7
+  - 🇩🇪 德国-8
+  - 🇩🇪 德国-9
+  - 🇩🇪 德国-10
+  - 🇩🇪 德国-11
+  - 🇩🇪 德国-12
+  - 🇩🇪 德国-13
+  - 🇩🇪 德国-14
+  - 🇩🇪 德国-15
+  - 🇩🇪 德国-16
+  - 🇩🇪 德国-17
+  - 🇩🇪 德国-18
+  - 🇩🇪 德国-19
+  - 🇩🇪 德国-20
+  - 🇩🇪 德国-21
+  - 🇩🇪 德国-22
+  - 🇩🇪 德国-23
+  - 🇩🇪 德国-24
+  - 🇩🇪 德国-25
+  - 🇩🇪 德国-26
+  - 🇩🇪 德国-27
+  - 🇩🇪 德国-28
+  - 🇩🇪 德国-29
+  - 🇩🇪 德国-30
+  - 🇩🇪 德国-31
+  - 🇩🇪 德国-32
+  - 🇩🇪 德国-33
+  - 🇩🇪 德国-34
+  - 🇩🇪 德国-35
+  - 🇩🇪 德国-36
+- name: 🌍 LOCAL
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🌍 LOCAL-1
+  - 🌍 LOCAL-2
+  - 🌍 LOCAL-3
+  - 🌍 LOCAL-4
+  - 🌍 LOCAL-5
+  - 🌍 LOCAL-6
+  - 🌍 LOCAL-7
+  - 🌍 LOCAL-8
+  - 🌍 LOCAL-9
+  - 🌍 LOCAL-10
+  - 🌍 LOCAL-11
+  - 🌍 LOCAL-12
+  - 🌍 LOCAL-13
+  - 🌍 LOCAL-14
+  - 🌍 LOCAL-15
+  - 🌍 LOCAL-16
+  - 🌍 LOCAL-17
+  - 🌍 LOCAL-18
+  - 🌍 LOCAL-19
+  - 🌍 LOCAL-20
+  - 🌍 LOCAL-21
+  - 🌍 LOCAL-22
+  - 🌍 LOCAL-23
+  - 🌍 LOCAL-24
+  - 🌍 LOCAL-25
+  - 🌍 LOCAL-26
+  - 🌍 LOCAL-27
+  - 🌍 LOCAL-28
+  - 🌍 LOCAL-29
+  - 🌍 LOCAL-30
+  - 🌍 LOCAL-31
+  - 🌍 LOCAL-32
+  - 🌍 LOCAL-33
+  - 🌍 LOCAL-34
+- name: 🇹🇭 泰国
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇹🇭 泰国-1
+  - 🇹🇭 泰国-2
+  - 🇹🇭 泰国-3
+  - 🇹🇭 泰国-4
+  - 🇹🇭 泰国-5
+  - 🇹🇭 泰国-6
+  - 🇹🇭 泰国-7
+  - 🇹🇭 泰国-8
+  - 🇹🇭 泰国-9
+  - 🇹🇭 泰国-10
+  - 🇹🇭 泰国-11
+  - 🇹🇭 泰国-12
+  - 🇹🇭 泰国-13
+  - 🇹🇭 泰国-14
+  - 🇹🇭 泰国-15
+  - 🇹🇭 泰国-16
+  - 🇹🇭 泰国-17
+  - 🇹🇭 泰国-18
+  - 🇹🇭 泰国-19
+  - 🇹🇭 泰国-20
+  - 🇹🇭 泰国-21
+  - 🇹🇭 泰国-22
+  - 🇹🇭 泰国-23
+  - 🇹🇭 泰国-24
+  - 🇹🇭 泰国-25
+  - 🇹🇭 泰国-26
+- name: 🇳🇱 荷兰
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇳🇱 荷兰-1
+  - 🇳🇱 荷兰-2
+  - 🇳🇱 荷兰-3
+  - 🇳🇱 荷兰-4
+  - 🇳🇱 荷兰-5
+  - 🇳🇱 荷兰-6
+  - 🇳🇱 荷兰-7
+  - 🇳🇱 荷兰-8
+  - 🇳🇱 荷兰-9
+  - 🇳🇱 荷兰-10
+  - 🇳🇱 荷兰-11
+  - 🇳🇱 荷兰-12
+  - 🇳🇱 荷兰-13
+  - 🇳🇱 荷兰-14
+  - 🇳🇱 荷兰-15
+  - 🇳🇱 荷兰-16
+  - 🇳🇱 荷兰-17
+  - 🇳🇱 荷兰-18
+  - 🇳🇱 荷兰-19
+  - 🇳🇱 荷兰-20
+  - 🇳🇱 荷兰-21
+  - 🇳🇱 荷兰-22
+  - 🇳🇱 荷兰-23
+  - 🇳🇱 荷兰-24
+- name: 🇷🇴 罗马尼亚
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇷🇴 罗马尼亚-1
+  - 🇷🇴 罗马尼亚-2
+  - 🇷🇴 罗马尼亚-3
+  - 🇷🇴 罗马尼亚-4
+  - 🇷🇴 罗马尼亚-5
+  - 🇷🇴 罗马尼亚-6
+  - 🇷🇴 罗马尼亚-7
+  - 🇷🇴 罗马尼亚-8
+  - 🇷🇴 罗马尼亚-9
+  - 🇷🇴 罗马尼亚-10
+  - 🇷🇴 罗马尼亚-11
+  - 🇷🇴 罗马尼亚-12
+  - 🇷🇴 罗马尼亚-13
+  - 🇷🇴 罗马尼亚-14
+  - 🇷🇴 罗马尼亚-15
+  - 🇷🇴 罗马尼亚-16
+  - 🇷🇴 罗马尼亚-17
+  - 🇷🇴 罗马尼亚-18
+- name: 🇨🇦 加拿大
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇦 加拿大-1
+  - 🇨🇦 加拿大-2
+  - 🇨🇦 加拿大-3
+  - 🇨🇦 加拿大-4
+  - 🇨🇦 加拿大-5
+  - 🇨🇦 加拿大-6
+  - 🇨🇦 加拿大-7
+  - 🇨🇦 加拿大-8
+  - 🇨🇦 加拿大-9
+  - 🇨🇦 加拿大-10
+  - 🇨🇦 加拿大-11
+  - 🇨🇦 加拿大-12
+  - 🇨🇦 加拿大-13
+  - 🇨🇦 加拿大-14
+  - 🇨🇦 加拿大-15
+- name: 🇯🇵 日本
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇯🇵 日本-1
+  - 🇯🇵 日本-2
+  - 🇯🇵 日本-3
+  - 🇯🇵 日本-4
+  - 🇯🇵 日本-5
+  - 🇯🇵 日本-6
+  - 🇯🇵 日本-7
+  - 🇯🇵 日本-8
+  - 🇯🇵 日本-9
+  - 🇯🇵 日本-10
+  - 🇯🇵 日本-11
+  - 🇯🇵 日本-12
+  - 🇯🇵 日本-13
+- name: 🇸🇬 新加坡
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇸🇬 新加坡-1
+  - 🇸🇬 新加坡-2
+  - 🇸🇬 新加坡-3
+  - 🇸🇬 新加坡-4
+  - 🇸🇬 新加坡-5
+  - 🇸🇬 新加坡-6
+  - 🇸🇬 新加坡-7
+  - 🇸🇬 新加坡-8
+  - 🇸🇬 新加坡-9
+  - 🇸🇬 新加坡-10
+- name: 🇫🇷 法国
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇫🇷 法国-1
+  - 🇫🇷 法国-2
+  - 🇫🇷 法国-3
+  - 🇫🇷 法国-4
+  - 🇫🇷 法国-5
+  - 🇫🇷 法国-6
+  - 🇫🇷 法国-7
+  - 🇫🇷 法国-8
+- name: 🇲🇽 墨西哥
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇲🇽 墨西哥-1
+  - 🇲🇽 墨西哥-2
+  - 🇲🇽 墨西哥-3
+  - 🇲🇽 墨西哥-4
+  - 🇲🇽 墨西哥-5
+  - 🇲🇽 墨西哥-6
+  - 🇲🇽 墨西哥-7
+- name: 🇵🇱 波兰
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇵🇱 波兰-1
+  - 🇵🇱 波兰-2
+  - 🇵🇱 波兰-3
+  - 🇵🇱 波兰-4
+  - 🇵🇱 波兰-5
+  - 🇵🇱 波兰-6
+  - 🇵🇱 波兰-7
+- name: 🇷🇺 俄罗斯
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇷🇺 俄罗斯-1
+  - 🇷🇺 俄罗斯-2
+  - 🇷🇺 俄罗斯-3
+  - 🇷🇺 俄罗斯-4
+  - 🇷🇺 俄罗斯-5
+  - 🇷🇺 俄罗斯-6
+- name: 🇻🇳 越南
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇻🇳 越南-1
+  - 🇻🇳 越南-2
+  - 🇻🇳 越南-3
+  - 🇻🇳 越南-4
+  - 🇻🇳 越南-5
+  - 🇻🇳 越南-6
+- name: 🇸🇪 瑞典
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇸🇪 瑞典-1
+  - 🇸🇪 瑞典-2
+  - 🇸🇪 瑞典-3
+  - 🇸🇪 瑞典-4
+- name: 🇮🇩 印尼
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇮🇩 印尼-1
+  - 🇮🇩 印尼-2
+  - 🇮🇩 印尼-3
+  - 🇮🇩 印尼-4
+- name: 🇫🇮 芬兰
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇫🇮 芬兰-1
+  - 🇫🇮 芬兰-2
+  - 🇫🇮 芬兰-3
+- name: 🌍 BY
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🌍 BY-1
+  - 🌍 BY-2
+  - 🌍 BY-3
+- name: 🇮🇱 以色列
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇮🇱 以色列-1
+  - 🇮🇱 以色列-2
+  - 🇮🇱 以色列-3
+- name: 🇬🇧 英国
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇬🇧 英国-1
+  - 🇬🇧 英国-2
+- name: 🇦🇺 澳大利亚
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇦🇺 澳大利亚-1
+  - 🇦🇺 澳大利亚-2
+- name: 🇧🇪 比利时
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇧🇪 比利时-1
+  - 🇧🇪 比利时-2
+- name: 🇮🇪 爱尔兰
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇮🇪 爱尔兰-1
+  - 🇮🇪 爱尔兰-2
+- name: 🇮🇹 意大利
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇮🇹 意大利-1
+  - 🇮🇹 意大利-2
+- name: 🇨🇭 瑞士
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇭 瑞士-1
+  - 🇨🇭 瑞士-2
+- name: 🇬🇷 希腊
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇬🇷 希腊-1
+  - 🇬🇷 希腊-2
+- name: 🇵🇭 菲律宾
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇵🇭 菲律宾-1
+  - 🇵🇭 菲律宾-2
+- name: 🌍 SA
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🌍 SA-1
+  - 🌍 SA-2
+- name: 🇨🇿 捷克
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇿 捷克-1
+- name: 🌍 EC
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🌍 EC-1
+- name: 🌍 BA
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🌍 BA-1
+- name: 🌍 CN
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🌍 CN-1
+- name: 🌍 CR
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🌍 CR-1
+- name: 🇭🇰 香港
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇭🇰 香港-1
+- name: 🌍 CY
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🌍 CY-1
+- name: 🌍 LT
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🌍 LT-1
+- name: 🇪🇸 西班牙
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇪🇸 西班牙-1
+- name: 🌍 NE
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🌍 NE-1
+- name: 🇹🇼 台湾
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇹🇼 台湾-1
+- name: 🌍 LU
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🌍 LU-1
+- name: 🇹🇷 土耳其
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇹🇷 土耳其-1
+rules:
+- GEOIP,CN,DIRECT
+- MATCH,🚀 节点选择
