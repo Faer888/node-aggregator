@@ -532,7 +532,10 @@ def node_to_clash(node):
         p["uuid"] = node["uuid"]
     if t == "vmess":
         p["alterId"] = node["alter_id"]
-        p["cipher"] = node["cipher"] or "auto"
+        cipher = str(node["cipher"] or "auto").lower()
+        if cipher not in ("auto", "aes-128-gcm", "chacha20-poly1305", "none", "zero"):
+            cipher = "auto"
+        p["cipher"] = cipher
     if t in ("trojan", "ss", "hysteria2", "anytls"):
         p["password"] = node["password"]
     if t == "ss":
