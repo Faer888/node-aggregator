@@ -615,7 +615,8 @@ def build_clash_yaml(nodes):
         "proxies": proxies,
         "proxy-groups": [
             {"name": "🚀 节点选择", "type": "select",
-             "proxies": ["♻️ 自动选择", "DIRECT"] + region_names},
+             "proxies": ["♻️ 自动选择", "🌐 全部节点", "DIRECT"] + region_names},
+            {"name": "🌐 全部节点", "type": "select", "proxies": names},
             {"name": "♻️ 自动选择", "type": "url-test", "proxies": names,
              "url": "http://www.gstatic.com/generate_204",
              "interval": 600, "tolerance": 50},
