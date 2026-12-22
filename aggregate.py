@@ -614,11 +614,15 @@ def build_clash_yaml(nodes):
     region_groups = []
     for cc, group_names in sorted(by_country.items(), key=lambda x: -len(x[1])):
         gname = f"{COUNTRY_FLAGS.get(cc, '🌍')} {COUNTRY_NAMES.get(cc, cc)} ({len(group_names)})"
-        region_groups.append({"name": gname, "type": "select", "proxies": group_names})
+        # 地区内自动切换: 本地区节点挨个试, 全挂了再切到全部节点池
+        region_groups.append({"name": gname, "type": "fallback",
+                              "proxies": group_names + [f"🌐 全部节点 ({total})"],
+                              "url": "http://www.gstatic.com/generate_204",
+                              "interval": 60})
 
     groups = [
         {"name": "🚀 节点选择", "type": "select",
-         "proxies": [f"⚡ 自动切换 ({total})", f"🌐 全部节点 ({total})",
+         "proxies": [f"🌐 全部节点 ({total})",
                      f"🏠 家宽节点 ({len(residential)})",
                      f"🏢 机房节点 ({len(datacenter)})", "DIRECT"]},
         # 全部节点做成自动测速组: 点它一次测完全部节点延迟,
@@ -626,14 +630,12 @@ def build_clash_yaml(nodes):
         {"name": f"🌐 全部节点 ({total})", "type": "url-test", "proxies": names,
          "url": "http://www.gstatic.com/generate_204",
          "interval": 300, "tolerance": 50},
-        # 自动切换: 当前节点挂了自动切到下一个能用的 (fallback 健康检查)
-        {"name": f"⚡ 自动切换 ({total})", "type": "fallback", "proxies": names,
-         "url": "http://www.gstatic.com/generate_204",
-         "interval": 60},
-        {"name": f"🏠 家宽节点 ({len(residential)})", "type": "select",
-         "proxies": residential or names},
-        {"name": f"🏢 机房节点 ({len(datacenter)})", "type": "select",
-         "proxies": datacenter or names},
+        {"name": f"🏠 家宽节点 ({len(residential)})", "type": "fallback",
+         "proxies": (residential or names) + [f"🌐 全部节点 ({total})"],
+         "url": "http://www.gstatic.com/generate_204", "interval": 60},
+        {"name": f"🏢 机房节点 ({len(datacenter)})", "type": "fallback",
+         "proxies": (datacenter or names) + [f"🌐 全部节点 ({total})"],
+         "url": "http://www.gstatic.com/generate_204", "interval": 60},
     ]
     if unknown:
         groups.append({"name": f"❓ 未知类型 ({len(unknown)})", "type": "select",
