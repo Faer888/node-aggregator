@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-nodes
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -29,6 +33,6 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add sub.txt sub-base64.txt stats.json
+          git add sub.txt sub-base64.txt clash.yaml stats.json
           git commit -m "Update nodes: $(date -u +%Y-%m-%dT%H:%M:%SZ)" || exit 0
           git push
