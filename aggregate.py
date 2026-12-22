@@ -614,9 +614,9 @@ def build_clash_yaml(nodes):
     region_groups = []
     for cc, group_names in sorted(by_country.items(), key=lambda x: -len(x[1])):
         gname = f"{COUNTRY_FLAGS.get(cc, '🌍')} {COUNTRY_NAMES.get(cc, cc)} ({len(group_names)})"
-        # 地区内自动切换: 本地区节点挨个试, 全挂了再切到全部节点池
+        # 地区内自动切换: 只在本地区节点里挨个试, 不混入全部节点池
         region_groups.append({"name": gname, "type": "fallback",
-                              "proxies": group_names + [f"🌐 全部节点 ({total})"],
+                              "proxies": group_names,
                               "url": "http://www.gstatic.com/generate_204",
                               "interval": 60})
 
@@ -638,10 +638,10 @@ def build_clash_yaml(nodes):
          "url": "http://www.gstatic.com/generate_204",
          "interval": 300, "tolerance": 50},
         {"name": f"🏠 家宽节点 ({len(residential)})", "type": "fallback",
-         "proxies": (residential or names) + [f"🌐 全部节点 ({total})"],
+         "proxies": residential or names,
          "url": "http://www.gstatic.com/generate_204", "interval": 60},
         {"name": f"🏢 机房节点 ({len(datacenter)})", "type": "fallback",
-         "proxies": (datacenter or names) + [f"🌐 全部节点 ({total})"],
+         "proxies": datacenter or names,
          "url": "http://www.gstatic.com/generate_204", "interval": 60},
     ]
     if unknown:
@@ -718,6 +718,8 @@ def main():
         hosting = server_hosting.get(n["server"])
         n["ip_type"] = "机房" if hosting else ("家宽" if hosting is False else "未知")
 
+    # 国内节点不要: 规则 GEOIP,CN 本就直连, 留着会被自动测速选成最快
+    alive = [n for n in alive if n["country"] != "CN"]
     # 按延迟排序(UDP未测的排后面), 再按解析IP去重: 同一IP只留延迟最低的一个
     alive.sort(key=lambda n: (n["latency"] is None, n["latency"] or 9999))
     seen_ip, selected = set(), []
