@@ -29,6 +29,7 @@ if sys.stdout.encoding and sys.stdout.encoding.lower() not in ("utf-8", "utf8"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 SOURCES = [
+    {"name": "VPNGate", "url": "https://www.vpngate.net/api/iphone/", "format": "vpngate"},
     {"name": "Pawdroid/Free-servers", "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub", "format": "base64_uri"},
     {"name": "ermaozi/get_subscribe", "url": "https://blog.ermao.net/sub/clash/ermao.net", "format": "clash"},
     {"name": "ripaojiedian/freenode", "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash", "format": "clash"},
@@ -78,7 +79,7 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/
 def fetch_source(source):
     for attempt in range(2):
         try:
-            r = requests.get(source["url"], timeout=20, headers=HEADERS)
+            r = requests.get(source["url"], timeout=90 if source.get("format") == "vpngate" else 20, headers=HEADERS)
             r.raise_for_status()
             return r.text
         except Exception as e:
@@ -100,9 +101,45 @@ def new_node(**kw):
                 host="", path="", service_name="", flow="", fingerprint="",
                 reality_pbk="", reality_sid="", skip_cert=False, plugin="",
                 plugin_opts="", obfs="", obfs_password="", alpn="",
-                congestion="", udp_relay_mode="", latency=None, source="")
+                congestion="", udp_relay_mode="", latency=None, source="",
+                ovpn_proto="tcp", ovpn_ca="", ovpn_cert="", ovpn_key="",
+                ovpn_cipher="", ovpn_auth="")
     base.update(kw)
     return base
+
+
+# ========== 解析: VPNGate OpenVPN ==========
+
+def parse_vpngate(text, source_name="VPNGate"):
+    nodes = []
+    for line in text.splitlines():
+        if not line or line.startswith("*") or line.startswith("#"):
+            continue
+        parts = line.split(",")
+        if len(parts) < 15:
+            continue
+        ip, cc = parts[1].strip(), parts[6].strip()
+        try:
+            cfg = base64.b64decode(parts[14]).decode("utf-8", "ignore")
+        except Exception:
+            continue
+        def block(tag):
+            m = re.search(rf"<{tag}>(.*?)</{tag}>", cfg, re.S)
+            return m.group(1).strip() if m else ""
+        remote = re.search(r"^remote\s+(\S+)\s+(\d+)", cfg, re.M)
+        proto = re.search(r"^proto\s+(\S+)", cfg, re.M)
+        cipher = re.search(r"^cipher\s+(\S+)", cfg, re.M)
+        auth = re.search(r"^auth\s+(\S+)", cfg, re.M)
+        if not remote or not block("ca"):
+            continue
+        nodes.append(new_node(
+            type="openvpn", server=remote.group(1), port=int(remote.group(2)),
+            name=f"VPNGate-{cc}-{ip}", source=source_name,
+            ovpn_proto=(proto.group(1) if proto else "tcp").replace("-client", ""),
+            ovpn_ca=block("ca"), ovpn_cert=block("cert"), ovpn_key=block("key"),
+            ovpn_cipher=cipher.group(1) if cipher else "",
+            ovpn_auth=auth.group(1) if auth else ""))
+    return nodes
 
 
 # ========== 解析: Clash YAML ==========
@@ -528,6 +565,18 @@ def node_to_clash(node):
     t = node["type"]
     p = {"name": node["name"], "type": t, "server": node["server"],
          "port": node["port"], "udp": True}
+    if t == "openvpn":
+        p["proto"] = node.get("ovpn_proto") or "tcp"
+        if node.get("ovpn_ca"):
+            p["ca"] = node["ovpn_ca"]
+        if node.get("ovpn_cert"):
+            p["cert"] = node["ovpn_cert"]
+        if node.get("ovpn_key"):
+            p["key"] = node["ovpn_key"]
+        if node.get("ovpn_cipher"):
+            p["cipher"] = node["ovpn_cipher"]
+        if node.get("ovpn_auth"):
+            p["auth"] = node["ovpn_auth"]
     if t in ("vmess", "vless"):
         p["uuid"] = node["uuid"]
     if t == "vmess":
@@ -676,7 +725,9 @@ def main():
         if not text:
             continue
         fmt = source["format"]
-        if fmt == "clash":
+        if fmt == "vpngate":
+            nodes = parse_vpngate(text, source["name"])
+        elif fmt == "clash":
             nodes = parse_clash_yaml(text, source["name"])
         elif fmt == "base64_uri":
             nodes = parse_base64_uri(text, source["name"])
@@ -754,7 +805,7 @@ def main():
     for cc, cnt in sorted(by_region.items(), key=lambda x: -x[1]):
         print(f"  {COUNTRY_FLAGS.get(cc, '🌍')} {COUNTRY_NAMES.get(cc, cc)} ({cc}): {cnt}")
 
-    uris = [node_to_uri(n) for n in selected]
+    uris = [u for u in (node_to_uri(n) for n in selected if n["type"] != "openvpn") if u]
     with open("sub.txt", "w", encoding="utf-8") as f:
         f.write("\n".join(uris) + "\n")
     with open("sub-base64.txt", "w", encoding="utf-8") as f:
