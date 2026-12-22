@@ -42,8 +42,8 @@ SOURCES = [
 
 TCP_TIMEOUT = 3
 TCP_WORKERS = 80
-PER_REGION_CAP = 30      # 每地区最多保留
-TOTAL_CAP = 600          # 总数上限, 按延迟优先
+PER_REGION_CAP = None    # 不设地区限量
+TOTAL_CAP = None         # 不设总数上限
 UDP_TYPES = {"hysteria2", "tuic"}   # UDP协议不做TCP测速
 SUPPORTED = {"vmess", "vless", "trojan", "ss", "hysteria2", "tuic", "anytls"}
 
@@ -436,7 +436,7 @@ def get_countries(servers):
         except Exception:
             pass
         time.sleep(0.5)
-    return {s: ip_country.get(ip, "XX") for s, ip in server_ip.items()}
+    return {s: ip_country.get(ip, "XX") for s, ip in server_ip.items()}, server_ip
 
 
 # ========== 输出: URI ==========
@@ -596,6 +596,16 @@ def node_to_clash(node):
 def build_clash_yaml(nodes):
     proxies = [node_to_clash(n) for n in nodes]
     names = [n["name"] for n in nodes]
+    # 按地区建分组, 导入后可按地区选节点; 地区内已按延迟排序
+    region_groups, region_names = [], []
+    by_country = {}
+    for n in nodes:
+        by_country.setdefault(n.get("country", "XX"), []).append(n["name"])
+    for cc, group_names in sorted(by_country.items(), key=lambda x: -len(x[1])):
+        gname = f"{COUNTRY_FLAGS.get(cc, '🌍')} {COUNTRY_NAMES.get(cc, cc)}"
+        region_names.append(gname)
+        region_groups.append({"name": gname, "type": "select",
+                              "proxies": group_names})
     config = {
         "mixed-port": 7890,
         "allow-lan": False,
@@ -605,11 +615,11 @@ def build_clash_yaml(nodes):
         "proxies": proxies,
         "proxy-groups": [
             {"name": "🚀 节点选择", "type": "select",
-             "proxies": ["♻️ 自动选择", "DIRECT"] + names},
+             "proxies": ["♻️ 自动选择", "DIRECT"] + region_names},
             {"name": "♻️ 自动选择", "type": "url-test", "proxies": names,
              "url": "http://www.gstatic.com/generate_204",
-             "interval": 300, "tolerance": 50},
-        ],
+             "interval": 600, "tolerance": 50},
+        ] + region_groups,
         "rules": ["GEOIP,CN,DIRECT", "MATCH,🚀 节点选择"],
     }
     return yaml.safe_dump(config, allow_unicode=True, sort_keys=False)
@@ -664,22 +674,21 @@ def main():
         return
 
     print("\nGeoIP地区识别中...")
-    countries = get_countries([n["server"] for n in alive])
+    countries, server_ip = get_countries([n["server"] for n in alive])
     for n in alive:
         n["country"] = countries.get(n["server"], "XX")
+        n["resolved_ip"] = server_ip.get(n["server"], "")
 
-    # 按延迟排序(UDP未测的排后面), 每地区限量, 总数限量
+    # 按延迟排序(UDP未测的排后面), 再按解析IP去重: 同一IP只留延迟最低的一个
     alive.sort(key=lambda n: (n["latency"] is None, n["latency"] or 9999))
-    region_count, selected = {}, []
+    seen_ip, selected = set(), []
     for n in alive:
-        cc = n["country"]
-        if region_count.get(cc, 0) >= PER_REGION_CAP:
+        key = n["resolved_ip"] or n["server"].lower()
+        if key in seen_ip:
             continue
-        region_count[cc] = region_count.get(cc, 0) + 1
+        seen_ip.add(key)
         selected.append(n)
-        if len(selected) >= TOTAL_CAP:
-            break
-    print(f"限量后输出 {len(selected)} 个 (每地区<={PER_REGION_CAP}, 总数<={TOTAL_CAP})")
+    print(f"IP去重后输出 {len(selected)} 个 (同IP移除 {len(alive) - len(selected)} 个, 不设地区/总数限量)")
 
     # 防劣化: 输出比上次少一半以上则保留旧文件
     try:
