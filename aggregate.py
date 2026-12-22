@@ -422,21 +422,24 @@ def get_countries(servers):
         for server, ip in zip(unique, ex.map(resolve_ip, unique)):
             if ip:
                 server_ip[server] = ip
-    ip_country = {}
+    ip_country, ip_hosting = {}, {}
     ips = list(set(server_ip.values()))
     for i in range(0, len(ips), 100):
         batch = ips[i:i + 100]
         try:
-            r = requests.post("http://ip-api.com/batch?fields=status,countryCode",
+            r = requests.post("http://ip-api.com/batch?fields=status,countryCode,hosting",
                               json=batch, timeout=15, headers=HEADERS)
             if r.status_code == 200:
                 for ip, info in zip(batch, r.json()):
                     if isinstance(info, dict) and info.get("status") == "success":
                         ip_country[ip] = info.get("countryCode", "XX")
+                        ip_hosting[ip] = bool(info.get("hosting", False))
         except Exception:
             pass
         time.sleep(0.5)
-    return {s: ip_country.get(ip, "XX") for s, ip in server_ip.items()}, server_ip
+    return ({s: ip_country.get(ip, "XX") for s, ip in server_ip.items()},
+            server_ip,
+            {s: ip_hosting.get(ip) for s, ip in server_ip.items()})
 
 
 # ========== 输出: URI ==========
@@ -596,16 +599,44 @@ def node_to_clash(node):
 def build_clash_yaml(nodes):
     proxies = [node_to_clash(n) for n in nodes]
     names = [n["name"] for n in nodes]
-    # 按地区建分组, 导入后可按地区选节点; 地区内已按延迟排序
-    region_groups, region_names = [], []
+    total = len(nodes)
+    residential = [n["name"] for n in nodes if n.get("ip_type") == "家宽"]
+    datacenter = [n["name"] for n in nodes if n.get("ip_type") == "机房"]
+    unknown = [n["name"] for n in nodes if n.get("ip_type") not in ("家宽", "机房")]
+
+    # 地区分组平铺: 点地区类目直接看到该地区全部节点
     by_country = {}
     for n in nodes:
         by_country.setdefault(n.get("country", "XX"), []).append(n["name"])
+    region_groups = []
     for cc, group_names in sorted(by_country.items(), key=lambda x: -len(x[1])):
-        gname = f"{COUNTRY_FLAGS.get(cc, '🌍')} {COUNTRY_NAMES.get(cc, cc)}"
-        region_names.append(gname)
-        region_groups.append({"name": gname, "type": "select",
-                              "proxies": group_names})
+        gname = f"{COUNTRY_FLAGS.get(cc, '🌍')} {COUNTRY_NAMES.get(cc, cc)} ({len(group_names)})"
+        region_groups.append({"name": gname, "type": "select", "proxies": group_names})
+
+    groups = [
+        {"name": "🚀 节点选择", "type": "select",
+         "proxies": [f"⚡ 自动切换 ({total})", f"🌐 全部节点 ({total})",
+                     f"🏠 家宽节点 ({len(residential)})",
+                     f"🏢 机房节点 ({len(datacenter)})", "DIRECT"]},
+        # 全部节点做成自动测速组: 点它一次测完全部节点延迟,
+        # 之后去各地区分组里延迟已经有了, 不用逐个地区测
+        {"name": f"🌐 全部节点 ({total})", "type": "url-test", "proxies": names,
+         "url": "http://www.gstatic.com/generate_204",
+         "interval": 300, "tolerance": 50},
+        # 自动切换: 当前节点挂了自动切到下一个能用的 (fallback 健康检查)
+        {"name": f"⚡ 自动切换 ({total})", "type": "fallback", "proxies": names,
+         "url": "http://www.gstatic.com/generate_204",
+         "interval": 60},
+        {"name": f"🏠 家宽节点 ({len(residential)})", "type": "select",
+         "proxies": residential or names},
+        {"name": f"🏢 机房节点 ({len(datacenter)})", "type": "select",
+         "proxies": datacenter or names},
+    ]
+    if unknown:
+        groups.append({"name": f"❓ 未知类型 ({len(unknown)})", "type": "select",
+                       "proxies": unknown})
+    groups += region_groups
+
     config = {
         "mixed-port": 7890,
         "allow-lan": False,
@@ -613,14 +644,7 @@ def build_clash_yaml(nodes):
         "log-level": "warning",
         "ipv6": True,
         "proxies": proxies,
-        "proxy-groups": [
-            {"name": "🚀 节点选择", "type": "select",
-             "proxies": ["♻️ 自动选择", "🌐 全部节点", "DIRECT"] + region_names},
-            {"name": "🌐 全部节点", "type": "select", "proxies": names},
-            {"name": "♻️ 自动选择", "type": "url-test", "proxies": names,
-             "url": "http://www.gstatic.com/generate_204",
-             "interval": 600, "tolerance": 50},
-        ] + region_groups,
+        "proxy-groups": groups,
         "rules": ["GEOIP,CN,DIRECT", "MATCH,🚀 节点选择"],
     }
     return yaml.safe_dump(config, allow_unicode=True, sort_keys=False)
@@ -675,10 +699,12 @@ def main():
         return
 
     print("\nGeoIP地区识别中...")
-    countries, server_ip = get_countries([n["server"] for n in alive])
+    countries, server_ip, server_hosting = get_countries([n["server"] for n in alive])
     for n in alive:
         n["country"] = countries.get(n["server"], "XX")
         n["resolved_ip"] = server_ip.get(n["server"], "")
+        hosting = server_hosting.get(n["server"])
+        n["ip_type"] = "机房" if hosting else ("家宽" if hosting is False else "未知")
 
     # 按延迟排序(UDP未测的排后面), 再按解析IP去重: 同一IP只留延迟最低的一个
     alive.sort(key=lambda n: (n["latency"] is None, n["latency"] or 9999))
@@ -709,7 +735,7 @@ def main():
         counters[cc] = counters.get(cc, 0) + 1
         flag = COUNTRY_FLAGS.get(cc, "🌍")
         region = COUNTRY_NAMES.get(cc, cc)
-        n["name"] = f"{flag} {region}-{counters[cc]:02d}"
+        n["name"] = f"{flag} {region}-{counters[cc]:02d}·{n.get('ip_type', '未知')}"
         by_region[cc] = by_region.get(cc, 0) + 1
     for cc, cnt in sorted(by_region.items(), key=lambda x: -x[1]):
         print(f"  {COUNTRY_FLAGS.get(cc, '🌍')} {COUNTRY_NAMES.get(cc, cc)} ({cc}): {cnt}")
