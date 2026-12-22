@@ -28,7 +28,7 @@ v2rayNG 镜像示例：https://gcore.jsdelivr.net/gh/Faer888/node-aggregator@mai
 
 ## 功能
 
-- 聚合 9 个公开源，支持 Clash YAML、base64 URI、明文 URI 三种格式
+- 聚合 16 个公开源，支持 Clash YAML、base64 URI、明文 URI 三种格式
 - 支持 ss / vmess / vless / trojan / hysteria2 / tuic / anytls，保全 ws、grpc、reality、flow、SNI 等参数
 - 两道去重：完整凭证去重 + 解析 IP 去重（同 IP 只留延迟最低的一个），不设地区与总数上限
 - TCP 并发测活（80 并发、3 秒超时），UDP 协议节点直接保留
@@ -75,6 +75,13 @@ python aggregate.py
 - Au1rxx/free-vpn-subscriptions：https://github.com/Au1rxx/free-vpn-subscriptions
 - sunmiao4458/free-proxy-airport：https://github.com/sunmiao4458/free-proxy-airport
 - MustafaBaqer/VestraNet-Nodes：https://github.com/MustafaBaqer/VestraNet-Nodes
+- lemonnova/free-clash-nodes：https://github.com/lemonnova/free-clash-nodes
+- Komeiji6/Clash-config：https://github.com/Komeiji6/Clash-config
+- passionsu-su/free-nodes-cn：https://github.com/passionsu-su/free-nodes
+- clash-sub-4bu：https://clash-sub-4bu.pages.dev/
+- fuzhang.net：https://fuzhang.net/proxy/clash.yaml
+- free-nodes/v2rayfree：https://github.com/free-nodes/v2rayfree
+- VPNGate：https://www.vpngate.net/
 
 ## 免责声明
 

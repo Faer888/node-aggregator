@@ -56,7 +56,7 @@ SUPPORTED = {"vmess", "vless", "trojan", "ss", "hysteria2", "tuic", "anytls"}
 
 COUNTRY_NAMES = {
     "US": "美国", "HK": "香港", "JP": "日本", "SG": "新加坡", "KR": "韩国",
-    "TW": "台湾", "GB": "英国", "DE": "德国", "FR": "法国", "NL": "荷兰",
+    "TW": "中国台湾", "GB": "英国", "DE": "德国", "FR": "法国", "NL": "荷兰",
     "CA": "加拿大", "AU": "澳大利亚", "IN": "印度", "RU": "俄罗斯", "BR": "巴西",
     "IT": "意大利", "ES": "西班牙", "SE": "瑞典", "CH": "瑞士", "NO": "挪威",
     "FI": "芬兰", "DK": "丹麦", "PL": "波兰", "CZ": "捷克", "RO": "罗马尼亚",
@@ -64,7 +64,12 @@ COUNTRY_NAMES = {
     "PT": "葡萄牙", "GR": "希腊", "TR": "土耳其", "UA": "乌克兰", "IL": "以色列",
     "AE": "阿联酋", "ZA": "南非", "MX": "墨西哥", "AR": "阿根廷", "TH": "泰国",
     "VN": "越南", "MY": "马来西亚", "ID": "印尼", "PH": "菲律宾", "NZ": "新西兰",
-    "CN": "中国", "XX": "未知",
+    "CN": "中国", "XX": "未知", "CY": "塞浦路斯", "EE": "爱沙尼亚", "KZ": "哈萨克斯坦",
+    "RS": "塞尔维亚", "BZ": "伯利兹", "NP": "尼泊尔", "LK": "斯里兰卡", "KH": "柬埔寨",
+    "LV": "拉脱维亚", "MD": "摩尔多瓦", "HR": "克罗地亚", "LT": "立陶宛", "GE": "格鲁吉亚",
+    "IS": "冰岛", "AL": "阿尔巴尼亚", "LU": "卢森堡", "SK": "斯洛伐克", "ME": "黑山",
+    "SC": "塞舌尔", "CW": "库拉索", "IQ": "伊拉克", "IR": "伊朗", "SI": "斯洛文尼亚",
+    "MT": "马耳他", "MC": "摩纳哥", "AD": "安道尔", "LI": "列支敦士登", "SM": "圣马力诺",
 }
 COUNTRY_FLAGS = {
     "US": "🇺🇸", "HK": "🇭🇰", "JP": "🇯🇵", "SG": "🇸🇬", "KR": "🇰🇷",
@@ -81,6 +86,12 @@ COUNTRY_FLAGS = {
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
 
+
+def flag_of(cc):
+    if cc in COUNTRY_FLAGS: return COUNTRY_FLAGS[cc]
+    if len(cc) == 2 and cc.isalpha():
+        return chr(0x1F1E6 + ord(cc[0]) - 65) + chr(0x1F1E6 + ord(cc[1]) - 65)
+    return "🌍"
 
 def fetch_source(source):
     for attempt in range(2):
@@ -402,7 +413,7 @@ def dedup_key(node):
     parts = [node["type"], node["server"].lower(), str(node["port"]),
              node["uuid"], node["password"], node["cipher"],
              node["network"], node["path"], node["host"], node["sni"],
-             node["service_name"], node["reality_pbk"], node["plugin"]]
+             node["service_name"], node["reality_pbk"], node["reality_sid"], node["plugin"], str(node["plugin_opts"]), node["obfs"], node["obfs_password"], str(node["alpn"]), node["flow"], node["fingerprint"]]
     return hashlib.md5("|".join(parts).encode()).hexdigest()
 
 
@@ -668,7 +679,7 @@ def build_clash_yaml(nodes):
         by_country.setdefault(n.get("country", "XX"), []).append(n["name"])
     region_groups = []
     for cc, group_names in sorted(by_country.items(), key=lambda x: -len(x[1])):
-        gname = f"{COUNTRY_FLAGS.get(cc, '🌍')} {COUNTRY_NAMES.get(cc, cc)} ({len(group_names)})"
+        gname = f"{flag_of(cc)} {COUNTRY_NAMES.get(cc, cc)} ({len(group_names)})"
         # 地区内自动切换: 只在本地区节点里挨个试, 不混入全部节点池
         region_groups.append({"name": gname, "type": "fallback",
                               "proxies": group_names,
@@ -804,12 +815,12 @@ def main():
     for n in selected:
         cc = n["country"]
         counters[cc] = counters.get(cc, 0) + 1
-        flag = COUNTRY_FLAGS.get(cc, "🌍")
+        flag = flag_of(cc)
         region = COUNTRY_NAMES.get(cc, cc)
         n["name"] = f"{flag} {region}-{counters[cc]:02d}·{n.get('ip_type', '未知')}"
         by_region[cc] = by_region.get(cc, 0) + 1
     for cc, cnt in sorted(by_region.items(), key=lambda x: -x[1]):
-        print(f"  {COUNTRY_FLAGS.get(cc, '🌍')} {COUNTRY_NAMES.get(cc, cc)} ({cc}): {cnt}")
+        print(f"  {flag_of(cc)} {COUNTRY_NAMES.get(cc, cc)} ({cc}): {cnt}")
 
     uris = [u for u in (node_to_uri(n) for n in selected if n["type"] != "openvpn") if u]
     with open("sub.txt", "w", encoding="utf-8") as f:
@@ -828,6 +839,9 @@ def main():
         "after_test": len(alive),
         "output_count": len(selected),
         "by_region": dict(sorted(by_region.items(), key=lambda x: -x[1])),
+        "by_kind": {k: sum(1 for n in selected if n.get("ip_type") == k) for k in ("家宽", "机房", "未知")},
+        "udp_count": sum(1 for n in selected if n["type"] in UDP_TYPES),
+        "openvpn_count": sum(1 for n in selected if n["type"] == "openvpn"),
     }
     with open("stats.json", "w", encoding="utf-8") as f:
         json.dump(stats, f, ensure_ascii=False, indent=2)
