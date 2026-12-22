@@ -42,6 +42,8 @@ SOURCES = [
     {"name": "Komeiji6/Clash-config", "url": "https://raw.githubusercontent.com/Komeiji6/Clash-config/main/cmfa-merged-config.yaml", "format": "clash"},
     {"name": "passionsu-su/free-nodes-cn", "url": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/cn.yaml", "format": "clash"},
     {"name": "clash-sub-4bu", "url": "https://clash-sub-4bu.pages.dev/clash.yaml", "format": "clash"},
+    {"name": "fuzhang.net", "url": "https://fuzhang.net/proxy/clash.yaml", "format": "clash"},
+    {"name": "free-nodes/v2rayfree", "url": "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub", "format": "base64_uri"},
     {"name": "MustafaBaqer/VestraNet-Nodes", "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt", "format": "uri_lines"},
 ]
 
