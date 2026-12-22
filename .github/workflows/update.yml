@@ -36,3 +36,10 @@ jobs:
           git add sub.txt sub-base64.txt clash.yaml stats.json
           git commit -m "Update nodes: $(date -u +%Y-%m-%dT%H:%M:%SZ)" || exit 0
           git push
+
+      - name: Purge jsDelivr cache
+        run: |
+          for f in clash.yaml sub-base64.txt sub.txt stats.json; do
+            curl -s "https://purge.jsdelivr.net/gh/Faer888/node-aggregator@main/$f" || true
+            echo
+          done
