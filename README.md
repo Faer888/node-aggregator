@@ -4,13 +4,27 @@
 
 ## 订阅地址
 
-注：raw.githubusercontent.com、cdn.jsdelivr.net、github.io 在部分网络会被重置，上表为 jsDelivr 备用 CDN 地址；不行可把域名换成 testingcf.jsdelivr.net 或 fastly.jsdelivr.net，路径不变。GitHub Pages 地址 https://faer888.github.io/node-aggregator/ 同样可用（视网络情况）。
+FlClash / Clash Meta 用 clash.yaml，v2rayNG / v2rayN 用 sub-base64.txt，明文 URI 列表用 sub.txt。以下地址任选一个能打开的：
 
-| 客户端 | 地址 |
-|---|---|
-| FlClash / Clash Meta | https://gcore.jsdelivr.net/gh/Faer888/node-aggregator@main/clash.yaml |
-| v2rayNG / v2rayN | https://gcore.jsdelivr.net/gh/Faer888/node-aggregator@main/sub-base64.txt |
-| 明文 URI 列表 | https://gcore.jsdelivr.net/gh/Faer888/node-aggregator@main/sub.txt |
+原始地址：
+- https://raw.githubusercontent.com/Faer888/node-aggregator/main/clash.yaml
+- https://raw.githubusercontent.com/Faer888/node-aggregator/main/sub-base64.txt
+- https://raw.githubusercontent.com/Faer888/node-aggregator/main/sub.txt
+
+GitHub Pages：
+- https://faer888.github.io/node-aggregator/clash.yaml
+- https://faer888.github.io/node-aggregator/sub-base64.txt
+- https://faer888.github.io/node-aggregator/sub.txt
+
+镜像（jsDelivr，四个域名任选，路径相同）：
+- https://cdn.jsdelivr.net/gh/Faer888/node-aggregator@main/clash.yaml
+- https://gcore.jsdelivr.net/gh/Faer888/node-aggregator@main/clash.yaml
+- https://testingcf.jsdelivr.net/gh/Faer888/node-aggregator@main/clash.yaml
+- https://fastly.jsdelivr.net/gh/Faer888/node-aggregator@main/clash.yaml
+
+v2rayNG 镜像示例：https://gcore.jsdelivr.net/gh/Faer888/node-aggregator@main/sub-base64.txt
+
+注：raw.githubusercontent.com、cdn.jsdelivr.net、github.io 在部分网络会被重置；jsDelivr 镜像有缓存，节点更新可能延迟，工作流每次运行后会自动清缓存。
 
 ## 功能
 
