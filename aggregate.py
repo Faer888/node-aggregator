@@ -38,6 +38,10 @@ SOURCES = [
     {"name": "passionsu-su/free-nodes", "url": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/all.yaml", "format": "clash"},
     {"name": "Au1rxx/free-vpn-subscriptions", "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/clash.yaml", "format": "clash"},
     {"name": "sunmiao4458/free-proxy-airport", "url": "https://sunmiao4458.github.io/free-proxy-airport/clash.yaml", "format": "clash"},
+    {"name": "lemonnova/free-clash-nodes", "url": "https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml", "format": "clash"},
+    {"name": "Komeiji6/Clash-config", "url": "https://raw.githubusercontent.com/Komeiji6/Clash-config/main/cmfa-merged-config.yaml", "format": "clash"},
+    {"name": "passionsu-su/free-nodes-cn", "url": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/cn.yaml", "format": "clash"},
+    {"name": "clash-sub-4bu", "url": "https://clash-sub-4bu.pages.dev/clash.yaml", "format": "clash"},
     {"name": "MustafaBaqer/VestraNet-Nodes", "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt", "format": "uri_lines"},
 ]
 
