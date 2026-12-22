@@ -620,11 +620,18 @@ def build_clash_yaml(nodes):
                               "url": "http://www.gstatic.com/generate_204",
                               "interval": 60})
 
+    # 节点选择必须引用地区组: 规则 MATCH 只指向节点选择,
+    # 地区组不嵌进来就是孤儿组, 在客户端点地区类目流量也不会走该地区
+    main_options = [f"🌐 全部节点 ({total})",
+                    f"🏠 家宽节点 ({len(residential)})",
+                    f"🏢 机房节点 ({len(datacenter)})"]
+    if unknown:
+        main_options.append(f"❓ 未知类型 ({len(unknown)})")
+    main_options += [g["name"] for g in region_groups]
+    main_options.append("DIRECT")
     groups = [
         {"name": "🚀 节点选择", "type": "select",
-         "proxies": [f"🌐 全部节点 ({total})",
-                     f"🏠 家宽节点 ({len(residential)})",
-                     f"🏢 机房节点 ({len(datacenter)})", "DIRECT"]},
+         "proxies": main_options},
         # 全部节点做成自动测速组: 点它一次测完全部节点延迟,
         # 之后去各地区分组里延迟已经有了, 不用逐个地区测
         {"name": f"🌐 全部节点 ({total})", "type": "url-test", "proxies": names,
